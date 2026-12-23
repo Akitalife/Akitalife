@@ -1,4 +1,4 @@
-- 👋 Hi, I’m the founder of Orbhue.
+- 👋 Hi
 - 👀 I’m interested in - ai, content, websites, videos, graphics, models and tools.
 - 🌱 I’m currently learning how to train my own ai tools even better!
 
