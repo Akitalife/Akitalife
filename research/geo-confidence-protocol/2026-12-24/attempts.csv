@@ -1,0 +1,1 @@
+run_id,prompt_id,exact_prompt,engine,surface,utc_timestamp,model_label,locale_intent,account_state,personalization_state,target_brand,target_domain,status,brand_mentioned,brand_recommended,first_listed,ordered_list_eligible,citation_assessable,target_domain_cited,recommended_entity_set_assessable,recommended_entities,notes
