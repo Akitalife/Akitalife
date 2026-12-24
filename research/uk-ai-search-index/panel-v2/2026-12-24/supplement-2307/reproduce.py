@@ -13,8 +13,10 @@ for o in obs:
 assert len(links)==62
 assert Counter(x['evidence_quality'] for x in links)=={'ax_displayed_destination':48,'dom_href':14}
 with (base.parent/'answer-observations.csv').open(encoding='utf-8',newline='') as f: original=list(csv.DictReader(f))
-assert sum(o['status']=='completed' for o in original)==3
-original_keys={(o['question_id'],o['surface']) for o in original if o['status']!='unrun'}
+assert len(original)==90 and sum(o['status']=='completed' for o in original)==3
+assert sum(o['status']=='unavailable' for o in original)==2
+assert sum(o['status']=='not_run' for o in original)==85
+original_keys={(o['question_id'],o['surface']) for o in original if o['status']!='not_run'}
 assert not original_keys.intersection((o['question_id'],o['surface']) for o in obs)
 print('New completed: 3; cumulative completed: 6 of 90 (6.7%); unavailable: 2; unrun: 82')
 print('New related cards: 28; inline destinations: 34; product cards without visible URL: 4')
