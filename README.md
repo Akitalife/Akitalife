@@ -26,10 +26,12 @@ The screenshots below show the separate web workspace using a genuine imported s
 
 ## Public GEO research & AI search intelligence
 
-- [UK AI Search Visibility Index — expanded December 2026 baseline](https://agentbrennan.com/ai-search-research-lab/#uk-ai-search-index): 30 fixed UK buyer questions across six industries, 150 observed web-discovery links from 121 distinct hostnames, and a separately labelled pilot of 3 completed consumer AI answers. Monthly comparison planned from January 2027.
+- [UK AI Search Visibility Index — expanded December 2026 baseline](https://agentbrennan.com/ai-search-research-lab/#uk-ai-search-index): 30 fixed UK buyer questions across six industries, 150 observed web-discovery links from 121 distinct hostnames, and a separately labelled consumer answer panel: 3 baseline observations plus 3 additional observations in the evening supplement. Monthly comparison planned from January 2027.
   - [Download the question panel, raw CSVs and reproducible Python analysis](research/uk-ai-search-index/panel-v2/2026-12-24/) · [Original December pilot archive](research/uk-ai-search-index/2026-12/).
-  - Web-discovery results are not Google rankings or generated-answer citations. Only 3 of 90 planned AI answer observations were completed; the remaining coverage is explicitly recorded.
+  - Web-discovery results are not Google rankings or generated-answer citations. 6 of 90 planned consumer answer observations completed across baseline and supplement; two attempted but unavailable and 82 unrun. [Evening supplement and reproducible counts](research/uk-ai-search-index/panel-v2/2026-12-24/supplement-2307/).
 - [Research paper: Counting Sources, Not Rankings](https://agentbrennan.com/geo-source-diversity-measurement-pilot/): why the number of returned links is not necessarily the number of distinct sources.
+- [GEO Confidence Protocol](https://agent-brennan-mcp.onrender.com/platform/research/geo-confidence-protocol): a transparent methodology for measuring recommendation and citation variability, with [blank worksheets and reproduction script](research/geo-confidence-protocol/2026-12-24/). The examples are illustrative, not measured performance.
+- [GEO platform comparison](https://agent-brennan-mcp.onrender.com/platform/benchmark): evidence-linked capability and pricing research, not an independent performance ranking.
 - [GEO Exchange](https://agent-brennan-mcp.onrender.com/platform?view=exchange): free source-linked AI search news and research discovery desk.
 
 Independent replication and corrections welcome. The pilot is exploratory research published by LB Marketing, not peer-reviewed evidence of market rankings.
