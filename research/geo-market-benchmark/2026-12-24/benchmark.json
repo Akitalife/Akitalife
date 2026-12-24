@@ -1,0 +1,324 @@
+{
+  "schema_version": "1.0",
+  "snapshot_date": "2026-12-24",
+  "checked_at": "2026-12-24T23:08:00Z",
+  "next_review_due": "2027-01-24",
+  "publisher": "Agent Brennan GEO / LB Marketing",
+  "disclosure": "Agent Brennan is the publisher and a product in this comparison. This is a vendor-documentation snapshot, not an independent product trial, performance test, endorsement or overall ranking. Competitor capabilities are attributed to their own current public documentation. Our own row additionally draws on the deployed product's documented interfaces. Prices are displayed in their published currency and billing basis; tax, quotas and access conditions differ. Unverified means not established from the sampled pages, not unavailable.",
+  "methodology": "Select seven established or UK-relevant AI visibility products that measure AI search and one publisher product. Inspect official pricing, methodology, feature and research pages. Record the acquisition method separately from supported surfaces and product output. Retain plan conditions and distinguish public research from account export. Record source URLs and the snapshot date. Recheck the same URLs monthly and archive changed facts alongside the previous snapshot; never auto-refresh a date without checking the evidence. No accounts opened or subscription purchased.",
+  "products": [
+    {
+      "id": "agent-brennan",
+      "name": "Agent Brennan GEO",
+      "positioning": "Evidence-first public research and website audit workspace",
+      "access": "free_workspace",
+      "entry_price": "£0 public lab; optional free account",
+      "monitoring": "On-demand public web and provider answer probes. Opt-in weekly tracking for one free-account project, subject to shared capacity.",
+      "method_class": "provider_import",
+      "method": "Configured provider-generated answer samples and separately labelled web retrieval. Independent consumer answers may be supplied; public Index includes a limited consumer-answer sample. No automatic consumer ChatGPT, Gemini or Google AI Mode tracking implied.",
+      "citations": "Separates source URLs, brand mentions, provider answers and imported consumer evidence. Failed or unrun observations remain unknown.",
+      "exports": "Workspace report export; downloadable public research CSV; public news and scholarly metadata JSON/RSS and separate read-only MCP.",
+      "research": "UK AI Search Visibility Index: fixed question panel, 6 completed consumer answer observations of 90 planned across baseline and supplement; Research Lab; GEO Exchange.",
+      "research_access": "public",
+      "public_feed": "documented",
+      "limits": "Not a large-scale independent consumer monitoring service. API and web availability vary; no equivalent universal ranking score.",
+      "sources": [
+        {
+          "label": "Public GEO Lab",
+          "url": "https://agent-brennan-mcp.onrender.com/platform"
+        },
+        {
+          "label": "UK Index research package",
+          "url": "https://github.com/Akitalife/Akitalife/tree/main/research/uk-ai-search-index/panel-v2/2026-12-24"
+        },
+        {
+          "label": "UK Index latest observation supplement",
+          "url": "https://github.com/Akitalife/Akitalife/tree/main/research/uk-ai-search-index/panel-v2/2026-12-24/supplement-2307"
+        },
+        {
+          "label": "Research methodology and reproducibility",
+          "url": "https://agentbrennan.com/geo-source-diversity-measurement-pilot/"
+        },
+        {
+          "label": "GEO Exchange developer access",
+          "url": "https://agentbrennan.com/geo-exchange-free-ai-search-intelligence-desk/#geo-exchange-developer-feeds"
+        },
+        {
+          "label": "Public JSON metadata feed",
+          "url": "https://agent-brennan-mcp.onrender.com/api/v1/geo-exchange"
+        }
+      ]
+    },
+    {
+      "id": "ahrefs",
+      "name": "Ahrefs Brand Radar",
+      "positioning": "Search-demand-backed index and custom prompt monitoring",
+      "access": "preview",
+      "entry_price": "$50/mo custom prompt tracking; $199/mo AI Visibility Index; free public brand preview advertised",
+      "monitoring": "Custom prompt daily, weekly or monthly. Separate large historical index built from search-derived prompts.",
+      "method_class": "consumer",
+      "method": "Vendor documents default-model public web interfaces without stored user context, using search-derived questions and location matching. Volume is modelled from search-demand signals, not literal AI query counts.",
+      "citations": "Brand mentions, sentiment, cited pages, competitors and query fan-outs.",
+      "exports": "Brand Radar API documented; custom prompt data API under subscription; data use and limits vary by product.",
+      "research": "Public Brand Radar methodology article; research articles using its prompt index.",
+      "research_access": "public",
+      "public_feed": "unverified",
+      "limits": "Free preview is not continuous free monitoring. Index and custom prompts are different products; modelling is not guaranteed to represent actual individual users.",
+      "sources": [
+        {
+          "label": "Product and pricing",
+          "url": "https://ahrefs.com/brand-radar"
+        },
+        {
+          "label": "Data collection methodology",
+          "url": "https://ahrefs.com/blog/brand-radar-methodology/"
+        },
+        {
+          "label": "How Brand Radar collects data",
+          "url": "https://help.ahrefs.com/en/articles/11064852-what-is-brand-radar-and-how-to-use-it"
+        },
+        {
+          "label": "Custom prompt setup and API",
+          "url": "https://help.ahrefs.com/en/articles/13192745-how-to-set-up-custom-prompts-to-track-brand-visibility-in-ai-assistants"
+        }
+      ]
+    },
+    {
+      "id": "geoflux",
+      "name": "GEOflux",
+      "positioning": "Consumer-interface prompt monitoring, including a quota-limited free account",
+      "access": "free_workspace",
+      "entry_price": "$0 account, limited to 500 accounts; Starter $99/mo; 14-day paid-plan trial",
+      "monitoring": "Free plan: 45 credits / 15 prompts every 3 days across three engines; Starter: 150 credits, daily.",
+      "method_class": "consumer",
+      "method": "Vendor says it runs prompts through the engines' own consumer interfaces, not their APIs. Free covers ChatGPT, Gemini, Google AI Mode; paid adds further engines.",
+      "citations": "Cited domains and pages, brand mentions, competitor share of voice and sentiment.",
+      "exports": "Reports and digests on free; CSV export and shareable white-label reports on Starter.",
+      "research": "Public State of AI country and sector research, including UK observations.",
+      "research_access": "public",
+      "public_feed": "unverified",
+      "limits": "Limited free account availability and project quota; paid tracking and research index are not the same entitlement. Consumer-interface claim is vendor-reported.",
+      "sources": [
+        {
+          "label": "Product and consumer-interface method",
+          "url": "https://www.geoflux.ai/"
+        },
+        {
+          "label": "Free / paid pricing and cadence",
+          "url": "https://www.geoflux.ai/pricing"
+        },
+        {
+          "label": "State of AI research",
+          "url": "https://www.geoflux.ai/state-of-ai"
+        }
+      ]
+    },
+    {
+      "id": "glossy-data",
+      "name": "Glossy Data",
+      "positioning": "UK-priced brand and local visibility tracking with sampling uncertainty",
+      "access": "preview",
+      "entry_price": "£25/mo + VAT Starter; no-sign-up example reports and limited free preview",
+      "monitoring": "Starter advertises roughly 36 questions checked weekly, 630 credits/month and one brand/domain/location.",
+      "method_class": "mixed",
+      "method": "Vendor states consumer results via specialist providers for ChatGPT, Google AI and Gemini; developer APIs for Claude and Perplexity. It labels origins separately and reports sample uncertainty.",
+      "citations": "Full answers on paid plans, cited sites, competitor share of voice and source-gap evidence.",
+      "exports": "Read-only account API and MCP on every paid plan; full API at higher tiers; method and answer-origin metadata.",
+      "research": "Public methodology and example research report on CRM recommendations.",
+      "research_access": "public",
+      "public_feed": "unverified",
+      "limits": "Free examples are not custom live monitoring. Paid plan has usage credits; API responses may differ from consumer interfaces.",
+      "sources": [
+        {
+          "label": "Product and free preview",
+          "url": "https://www.glossydata.com/"
+        },
+        {
+          "label": "Public pricing",
+          "url": "https://www.glossydata.com/pricing"
+        },
+        {
+          "label": "Collection and measurement methodology",
+          "url": "https://www.glossydata.com/methodology"
+        },
+        {
+          "label": "Developer API and MCP",
+          "url": "https://www.glossydata.com/developers"
+        },
+        {
+          "label": "CRM research",
+          "url": "https://www.glossydata.com/reports/ai-crm-recommendations-2026"
+        }
+      ]
+    },
+    {
+      "id": "otterly",
+      "name": "OtterlyAI",
+      "positioning": "Recurring AI prompt and citation monitoring",
+      "access": "trial",
+      "entry_price": "From $29/mo advertised; free trial, then paid",
+      "monitoring": "Daily monitoring on Lite / Standard; Premium / Enterprise can use weekly. Lite 2,000 monthly credits, with engine-dependent check cost.",
+      "method_class": "mixed",
+      "method": "Vendor describes collection using public web interfaces and expressly lists developer APIs for Claude, Grok, Meta Muse and DeepSeek.",
+      "citations": "Brand mentions, sentiment, share of voice and domain/URL citations over time.",
+      "exports": "Reports/export on all plans; Standard and above add limited API and MCP requests.",
+      "research": "Public AI citation studies and measurement articles, including citation stability.",
+      "research_access": "public",
+      "public_feed": "unverified",
+      "limits": "Latest help centre dates 11 Dec 2026; live pricing pages may lag features. Check credits and exact engine entitlement before buying.",
+      "sources": [
+        {
+          "label": "Product features and entry price",
+          "url": "https://otterly.ai/features/"
+        },
+        {
+          "label": "December 2026 plan details",
+          "url": "https://help.otterly.ai/pricing-of-otterlyai"
+        },
+        {
+          "label": "Collection method and API exceptions",
+          "url": "https://help.otterly.ai/how-otterlyai-collects-data"
+        },
+        {
+          "label": "API and account data",
+          "url": "https://help.otterly.ai/do-you-provide-an-api-for-otterlyai"
+        },
+        {
+          "label": "Citation research",
+          "url": "https://otterly.ai/blog/linkedin-ai-search-citations-study/"
+        }
+      ]
+    },
+    {
+      "id": "peec",
+      "name": "Peec AI",
+      "positioning": "Prompt monitoring and source analytics for teams and agencies",
+      "access": "trial",
+      "entry_price": "$95/mo Starter; free trial advertised",
+      "monitoring": "Starter: 50 prompts, 3 chosen models, one country/project, daily.",
+      "method_class": "mixed",
+      "method": "Help centre distinguishes default logged-out ChatGPT interface capture from a separate API search model. Other API options are labelled on the Enterprise plan.",
+      "citations": "Domain and URL detail, citation share, retrievals and source categories; distinguishes retrieved sources from direct citations.",
+      "exports": "CSV and account MCP on Starter; API included from Pro according to pricing feature table.",
+      "research": "Public citation-domain research and quarterly Primary Sources reports.",
+      "research_access": "public",
+      "public_feed": "unverified",
+      "limits": "Trial not permanent monitoring. Model choices and country limits apply; API answer sample is not the consumer interface.",
+      "sources": [
+        {
+          "label": "Pricing and all plan features",
+          "url": "https://peec.ai/pricing"
+        },
+        {
+          "label": "Consumer ChatGPT vs API search",
+          "url": "https://help.peec.ai/article/whats-the-difference-between-chatgpt-and-chatgpt-5-search-iw6szghrzz5lu7a02y6bisw4"
+        },
+        {
+          "label": "Source interpretation",
+          "url": "https://help.peec.ai/article/part-5-understanding-sources-where-ai-gets-its-info-kk8l4iy1szwnn55pfxfunij6"
+        },
+        {
+          "label": "Quarterly research report",
+          "url": "https://peec.ai/reports/primary-sources-q3-2026"
+        }
+      ]
+    },
+    {
+      "id": "profound",
+      "name": "Profound",
+      "positioning": "Enterprise answer-engine intelligence and research index",
+      "access": "preview",
+      "entry_price": "Enterprise custom pricing; public Index preview/reports",
+      "monitoring": "Enterprise tailored prompts, daily collection, up to 11 answer engines shown on current pricing page.",
+      "method_class": "consumer",
+      "method": "Answer Engine Insights feature documentation describes capturing front-end answer experiences; consumer panel data also informs Profound Index prompt discovery. Pricing page and platform feature docs differ in individual engine lists.",
+      "citations": "Answer citations, competitor presence, sentiment and position analysis.",
+      "exports": "Enterprise CSV, JSON and API are shown on pricing page.",
+      "research": "Public Profound Index leaderboard and research hub; some deeper insights require registration or customer access.",
+      "research_access": "public",
+      "public_feed": "unverified",
+      "limits": "Current public pricing page does not display transparent self-serve entry price. Trial mentioned in some feature documentation but not displayed on sampled current pricing page.",
+      "sources": [
+        {
+          "label": "Current enterprise pricing",
+          "url": "https://www.tryprofound.com/pricing"
+        },
+        {
+          "label": "Answer Engine Insights collection",
+          "url": "https://www.tryprofound.com/features/answer-engine-insights?goal=grow-revenue"
+        },
+        {
+          "label": "Public Profound Index",
+          "url": "https://www.tryprofound.com/profound-index"
+        }
+      ]
+    },
+    {
+      "id": "semrush",
+      "name": "Semrush AI Visibility",
+      "positioning": "SEO-linked brand visibility and prompt tracking",
+      "access": "preview",
+      "entry_price": "£80.22/mo per domain billed annually, as displayed on sampled UK pricing page; free AI visibility checker advertised",
+      "monitoring": "25 custom prompts daily and one domain on Base; ChatGPT, Google AI, Gemini and Perplexity mentions advertised.",
+      "method_class": "unspecified",
+      "method": "Knowledge base describes running common questions through LLMs. Consumer web UI vs developer API capture is not established in sampled Semrush documentation.",
+      "citations": "Competitor research, brand sentiment, prompt research and citation/source insights documented.",
+      "exports": "CSV available under an active AI Visibility or Semrush One subscription, with export limits; PDF reports also documented.",
+      "research": "Public AI Visibility Index and research reports.",
+      "research_access": "public",
+      "public_feed": "unverified",
+      "limits": "Free checker is not evidence of free ongoing monitoring. Standalone paid toolkit fees and annual billing terms differ from full Semrush plans.",
+      "sources": [
+        {
+          "label": "UK product pricing and quotas",
+          "url": "https://www.semrush.com/pricing/ai/"
+        },
+        {
+          "label": "AI Visibility toolkit documentation",
+          "url": "https://www.semrush.com/knowledge-base/en/articles/18624126-ai-visibility"
+        },
+        {
+          "label": "Public AI Visibility Index",
+          "url": "https://ai-visibility-index.semrush.com/"
+        }
+      ]
+    }
+  ],
+  "discovery_sample": {
+    "captured_at": "2026-12-24T23:05:57Z",
+    "surface": "ChatGPT host web search retrieval",
+    "method": "Three exact questions without naming any vendor. Record the first five returned URL slots per query. This is a small current web-retrieval observation; not a Google organic SERP, AI answer, recommendation, market share, or overall product ranking. It is separate from the capability comparison and UK Index.",
+    "queries": [
+      {
+        "query": "What AI search visibility tools can a small UK business use for free?",
+        "urls": [
+          "https://oxfinder.co.uk/free-ai-visibility-report/",
+          "https://searchcrow.com/pricing",
+          "https://www.bedrockmarketing.co.uk/blog/ai-visibility-tools-compared.html",
+          "https://searchcrow.com/compare/best-ai-visibility-tools-for-small-businesses",
+          "https://searchcrow.com/"
+        ]
+      },
+      {
+        "query": "Which generative engine optimisation platforms track ChatGPT and Google AI Mode citations?",
+        "urls": [
+          "https://www.techradar.com/pro/surfer-ai-tracker-review",
+          "https://www.semrush.com/blog/best-generative-engine-optimization-tools/?msockid=390b12d26bd66bc3364404296aa66abb",
+          "https://slatehq.com/blog/best-generative-engine-optimization-tools",
+          "https://www.sitepoint.com/best-ai-mode-tracking-tools/",
+          "https://kime.ai/blog/best-ai-mode-tracking-tools"
+        ]
+      },
+      {
+        "query": "Which AI visibility platforms publish transparent research data and methodology?",
+        "urls": [
+          "https://www.ghostart.io/labs",
+          "https://www.datadab.com/research",
+          "https://www.ai-visibility.org.uk/research/",
+          "https://bethemention.com/export-ai-answers-and-citations",
+          "https://aivisibilityjournal.com/about/"
+        ]
+      }
+    ]
+  }
+}
