@@ -24,6 +24,14 @@ The screenshots below show the separate web workspace using a genuine imported s
 ![Evidence-led next steps](https://agentbrennan.com/wp-content/uploads/2026/12/geo-showcase-actions.jpg)
 
 
+## Public GEO research & AI search intelligence
+
+- [UK AI Search Visibility Index — December 2026](research/uk-ai-search-index/2026-12/): exact recorded search links, transparent methodology and a reproducible Python analysis.
+- [Research paper: Counting Sources, Not Rankings](https://agentbrennan.com/geo-source-diversity-measurement-pilot/): why the number of returned links is not necessarily the number of distinct sources.
+- [GEO Exchange](https://agent-brennan-mcp.onrender.com/platform?view=exchange): free source-linked AI search news and research discovery desk.
+
+Independent replication and corrections welcome. The pilot is exploratory research published by LB Marketing, not peer-reviewed evidence of market rankings.
+
 <!---
 Akitalife/Akitalife is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
