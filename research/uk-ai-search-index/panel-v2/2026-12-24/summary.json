@@ -1,0 +1,65 @@
+{
+  "release": "2026-12-24 expanded pilot",
+  "panel_questions": 30,
+  "web": {
+    "links": 150,
+    "hosts": 121,
+    "hostpath": 145,
+    "withinQuestionRepeated": 22,
+    "sector": [
+      {
+        "sector": "Home energy",
+        "links": 25,
+        "hosts": 21,
+        "question_repeat_slots": 2
+      },
+      {
+        "sector": "Garden retail",
+        "links": 25,
+        "hosts": 21,
+        "question_repeat_slots": 3
+      },
+      {
+        "sector": "Business software",
+        "links": 25,
+        "hosts": 21,
+        "question_repeat_slots": 3
+      },
+      {
+        "sector": "Local services",
+        "links": 25,
+        "hosts": 22,
+        "question_repeat_slots": 3
+      },
+      {
+        "sector": "Consumer retail",
+        "links": 25,
+        "hosts": 16,
+        "question_repeat_slots": 8
+      },
+      {
+        "sector": "Business services",
+        "links": 25,
+        "hosts": 22,
+        "question_repeat_slots": 3
+      }
+    ]
+  },
+  "answers": {
+    "target_slots": 90,
+    "completed": 3,
+    "unavailable": 2,
+    "not_run": 85,
+    "related_external_cards": 24,
+    "inline_destinations": 24
+  },
+  "notes": "Two distinct answer surfaces observed; Perplexity sign-in required. Card and inline counts overlap and must not be added as unique URLs. No generated answer citation ranking or claim accuracy measured.",
+  "matched_legacy_retest": {
+    "old_links": 15,
+    "current_links": 15,
+    "old_hosts": 12,
+    "current_hosts": 13,
+    "overlap_exact_urls": 7,
+    "overlap_hosts": 6
+  }
+}
