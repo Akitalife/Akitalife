@@ -1,0 +1,5 @@
+# Protocol amendment 01 — 24 December 2026, 23:33 UTC
+
+The first two exploratory signed-out consumer Search runs had no visible model label. To meet the independent editorial request for model provenance, the study will use a single named model explicitly visible in the ChatGPT consumer interface, signed in, in fresh independent conversations (Temporary Chat if available), with Search enabled. The exact visible model label, actual sign-in state, temporary setting, and localisation will be recorded; the model is not yet selected or verified.
+
+The two signed-out observations remain archived in `batch-20261224-2331/` as a separate exploratory stratum; they do not count towards any of the 90 matched named-model slots. Reset planned named-model coverage to zero; keep the same 30 questions, three repeats, fixed order, and analysis rules in PROTOCOL.md. Keep repeats on separate dates/windows where practical. No paid API, synthetic answers, account switching, or limit circumvention. If genuine named-model consumer access is not available, record the blocker rather than substitute or silently pool data.
