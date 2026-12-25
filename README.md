@@ -9,6 +9,12 @@
 
 ## Agent Brennan GEO — free AI search visibility audit
 
+<img src="agent-brennan-geo-icon.png" width="96" height="96" alt="Official Agent Brennan GEO app icon" />
+
+**Published by LB Marketing · ChatGPT v2.4.13 · 19 read-only MCP tools.**
+
+[Free GEO Lab](https://agent-brennan-mcp.onrender.com/platform) · [GEO Exchange](https://agent-brennan-mcp.onrender.com/platform?view=exchange) · [MCP installation guide](https://agentbrennan.com/agent-brennan-geo-install/) · [Glama](https://glama.ai/mcp/connectors/io.github.Akitalife/agent-brennan-geo) · [Official MCP Registry](https://registry.modelcontextprotocol.io/?q=agent-brennan-geo)
+
 [**Install free in ChatGPT**](https://chatgpt.com/plugins/plugin_asdk_app_6afde13bc5288191a8bef249135f5909) · [Web evidence workspace](https://agentbrennan.com/geo-evidence-lab/) · [Product Hunt](https://www.producthunt.com/products/agent-brennan-geo)
 
 Investigate public website visibility with actual search evidence, compare observed source domains, and work through prioritised actions. Separate results that were observed from checks that could not be measured.
