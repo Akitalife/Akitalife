@@ -11,13 +11,13 @@
 
 <img src="agent-brennan-geo-icon.png" width="96" height="96" alt="Official Agent Brennan GEO app icon" />
 
-**Published by LB Marketing · ChatGPT v2.4.13 · 19 read-only MCP tools.**
+**Published by LB Marketing · ChatGPT v2.4.15 · 21 read-only MCP tools.**
 
-[Free GEO Lab](https://agent-brennan-mcp.onrender.com/platform) · [GEO Exchange](https://agent-brennan-mcp.onrender.com/platform?view=exchange) · [MCP installation guide](https://agentbrennan.com/agent-brennan-geo-install/) · [Glama](https://glama.ai/mcp/connectors/io.github.Akitalife/agent-brennan-geo) · [Official MCP Registry](https://registry.modelcontextprotocol.io/?q=agent-brennan-geo)
+[Free GEO Lab](https://geo.agentbrennan.com/platform) · [GEO Exchange](https://geo.agentbrennan.com/platform?view=exchange) · [MCP installation guide](https://agentbrennan.com/agent-brennan-geo-install/) · [Glama](https://glama.ai/mcp/connectors/io.github.Akitalife/agent-brennan-geo) · [Official MCP Registry](https://registry.modelcontextprotocol.io/?q=agent-brennan-geo)
 
 [**Install free in ChatGPT**](https://chatgpt.com/plugins/plugin_asdk_app_6afde13bc5288191a8bef249135f5909) · [Web evidence workspace](https://agentbrennan.com/geo-evidence-lab/) · [Product Hunt](https://www.producthunt.com/products/agent-brennan-geo)
 
-Investigate public website visibility with actual search evidence, compare observed source domains, and work through prioritised actions. Separate results that were observed from checks that could not be measured.
+Investigate public website visibility using query-attributed search sources, independently observed AI answer evidence where available, competitor comparisons and page-specific prioritised actions. The ChatGPT app can use its host’s web research; the separate GEO Lab also offers direct API samples and connected, read-only Google Search Console metrics for properties the user is authorised to access. Observed results, unmeasured checks and provider limits remain distinct. No universal AI ranking or guaranteed citation is claimed.
 
 ### See the workflow
 
@@ -36,9 +36,9 @@ The screenshots below show the separate web workspace using a genuine imported s
   - [Download the question panel, raw CSVs and reproducible Python analysis](research/uk-ai-search-index/panel-v2/2026-12-24/) · [Original December pilot archive](research/uk-ai-search-index/2026-12/).
   - Web-discovery results are not Google rankings or generated-answer citations. 6 of 90 planned consumer answer observations completed across baseline and supplement; two attempted but unavailable and 82 unrun. [Evening supplement and reproducible counts](research/uk-ai-search-index/panel-v2/2026-12-24/supplement-2307/).
 - [Research paper: Counting Sources, Not Rankings](https://agentbrennan.com/geo-source-diversity-measurement-pilot/): why the number of returned links is not necessarily the number of distinct sources.
-- [GEO Confidence Protocol](https://agent-brennan-mcp.onrender.com/platform/research/geo-confidence-protocol): a transparent methodology for measuring recommendation and citation variability, with [blank worksheets and reproduction script](research/geo-confidence-protocol/2026-12-24/). The examples are illustrative, not measured performance.
-- [GEO platform comparison](https://agent-brennan-mcp.onrender.com/platform/benchmark): evidence-linked capability and pricing research, not an independent performance ranking.
-- [GEO Exchange](https://agent-brennan-mcp.onrender.com/platform?view=exchange): free source-linked AI search news and research discovery desk.
+- [GEO Confidence Protocol](https://geo.agentbrennan.com/platform/research/geo-confidence-protocol): a transparent methodology for measuring recommendation and citation variability, with [blank worksheets and reproduction script](research/geo-confidence-protocol/2026-12-24/). The examples are illustrative, not measured performance.
+- [GEO platform comparison](https://geo.agentbrennan.com/platform/benchmark): evidence-linked capability and pricing research, not an independent performance ranking.
+- [GEO Exchange](https://geo.agentbrennan.com/platform?view=exchange): free source-linked AI search news and research discovery desk.
 
 Independent replication and corrections welcome. The pilot is exploratory research published by LB Marketing, not peer-reviewed evidence of market rankings.
 
@@ -46,7 +46,7 @@ Independent replication and corrections welcome. The pilot is exploratory resear
 
 [**Join the open research review on GitHub →**](https://github.com/Akitalife/Akitalife/issues/1)
 
-Help us make GEO measurement more useful and reproducible. Try the [free GEO Lab](https://agent-brennan-mcp.onrender.com/platform), inspect the public datasets and scripts above, then tell us what you found. We welcome critical feedback, reproducible errors and suggestions as much as praise.
+Help us make GEO measurement more useful and reproducible. Try the [free GEO Lab](https://geo.agentbrennan.com/platform), inspect the public datasets and scripts above, then tell us what you found. We welcome critical feedback, reproducible errors and suggestions as much as praise.
 
 - **Research review:** can you reproduce the counts, challenge the methodology, or identify a missing measurement? Include the question, run date, AI surface/model if visible, and the public evidence used. [Email the research team](mailto:info@agentbrennan.com?subject=Independent%20GEO%20research%20feedback).
 - **Product review:** if you've actually tried the tool, leave an honest review on [Product Hunt](https://www.producthunt.com/products/agent-brennan-geo). Tell us what was useful and what wasn't.
