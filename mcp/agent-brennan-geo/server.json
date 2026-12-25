@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Akitalife/agent-brennan-geo",
+  "description": "Free read-only AI search visibility, citation evidence, competitor research and GEO/AEO audits.",
+  "title": "Agent Brennan GEO",
+  "version": "2.4.13",
+  "websiteUrl": "https://agentbrennan.com/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://agent-brennan-mcp.onrender.com/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://agent-brennan-mcp.onrender.com/platform/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ]
+}
