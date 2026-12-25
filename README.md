@@ -38,6 +38,8 @@ Independent replication and corrections welcome. The pilot is exploratory resear
 
 ## Independent testing & feedback
 
+[**Join the open research review on GitHub →**](https://github.com/Akitalife/Akitalife/issues/1)
+
 Help us make GEO measurement more useful and reproducible. Try the [free GEO Lab](https://agent-brennan-mcp.onrender.com/platform), inspect the public datasets and scripts above, then tell us what you found. We welcome critical feedback, reproducible errors and suggestions as much as praise.
 
 - **Research review:** can you reproduce the counts, challenge the methodology, or identify a missing measurement? Include the question, run date, AI surface/model if visible, and the public evidence used. [Email the research team](mailto:info@agentbrennan.com?subject=Independent%20GEO%20research%20feedback).
