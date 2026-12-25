@@ -1,0 +1,55 @@
+{
+  "planned_slots": 90,
+  "matched_completed": 12,
+  "matched_unavailable_retryable": 0,
+  "matched_not_run": 78,
+  "matched_attempts": 12,
+  "other_stratum_attempts": [],
+  "questions_with_at_least_one": 12,
+  "questions_with_at_least_two": 0,
+  "questions_with_three": 0,
+  "minimum_design_met": false,
+  "matched_pairs": 0,
+  "primary_two_repeat_summary": {
+    "candidate_jaccard": {
+      "eligible_questions": 0,
+      "mean": null
+    },
+    "recommendation_jaccard": {
+      "eligible_questions": 0,
+      "mean": null
+    },
+    "hostname_jaccard": {
+      "eligible_questions": 0,
+      "mean": null
+    },
+    "first_listed_agreement": {
+      "eligible_questions": 0,
+      "mean": null
+    }
+  },
+  "target_settings": {
+    "visible_model": "GPT-6.2 Sol",
+    "model_mode": "Instant",
+    "surface": "ChatGPT consumer Search",
+    "session": "signed-in; fresh unpersonalized Temporary Chat",
+    "search_mode": "explicit Web search tool",
+    "region": "UK intent; actual localisation not separately displayed"
+  },
+  "batch_manifest": [
+    {
+      "file": "batch-20261225-1022/observations.json",
+      "sha256": "83812f8bb6fcfd7a909b23b3f11e7c6d6ba82f2539edeec4f0538ea3a973f193"
+    },
+    {
+      "file": "batch-20261225-1200/observations.json",
+      "sha256": "8b836fd18cd6375da19720f567e7ef532114d67797445f3a77eeffd5ed039afd"
+    }
+  ],
+  "limitations": [
+    "Partial coverage is not a final result.",
+    "Exact inline href hostnames only; source-card titles excluded.",
+    "Names are case/whitespace-normalised without guessing aliases; candidates, recommendations and other mentions are distinct.",
+    "Matched observational data, not population inference, claim verification, or causal effect."
+  ]
+}
