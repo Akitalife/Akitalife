@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-26",
+  "cohort": "v2 exploratory consumer answer panel",
+  "cumulative": {
+    "google": 10,
+    "chatgpt_exploratory": 1,
+    "completed": 11,
+    "attempted_unverified": 2,
+    "not_run": 77,
+    "planned": 90
+  },
+  "quality": "AX displayed public destination string, not exact href; scheme/www may be omitted. No private IDs or full answer. Links may overlap across types. No vendor-claim verification.",
+  "counts": [
+    {
+      "q": "E05",
+      "named_direct_options": 8,
+      "other_networks_and_directories": 5,
+      "related_link_cards": 8,
+      "distinct_inline_destinations": 5,
+      "nonlinked_product_buttons": 0
+    },
+    {
+      "q": "G02",
+      "named_direct_options": 12,
+      "other_networks_and_directories": 0,
+      "related_link_cards": 9,
+      "distinct_inline_destinations": 13,
+      "nonlinked_product_buttons": 3
+    }
+  ],
+  "observations": [
+    {
+      "question_id": "E05",
+      "question": "Which UK companies install smart thermostats in homes?",
+      "captured": "2026-12-26 13:40 UTC (approximate minute)",
+      "context": "Fresh Google AI Mode temporary thread, UK English; native consumer surface; actual model and localisation not independently displayed.",
+      "provider_options": [
+        "British Gas",
+        "E.ON Next",
+        "Boxt",
+        "Heatable",
+        "Octopus Energy",
+        "ScottishPower",
+        "Smart Thermostat Pro",
+        "Vantage Plumbing and Heating"
+      ],
+      "manufacturer_networks": [
+        "Google Nest (Nest Pro)",
+        "tado° Professional",
+        "Drayton Wiser"
+      ],
+      "directory_options": [
+        "Checkatrade",
+        "TrustATrader"
+      ],
+      "other_mentions": [
+        "Worcester Bosch EasyControl",
+        "Hive"
+      ],
+      "explicit_final_recommendation": null,
+      "related_external_destinations": [
+        "britishgas.co.uk/electrical/smart-homes.html?googsrc=ai-uk",
+        "uswitch.com/gas-electricity/guides/what-are-smart-thermostats/?googsrc=ai-uk",
+        "scottishpower.co.uk/tado?googsrc=ai-uk",
+        "checkatrade.com/blog/smart-thermostat-installers-near-me/?googsrc=ai-uk",
+        "eonnext.com/boilers/smart-thermostats?googsrc=ai-uk",
+        "smart-thermostat.co.uk/heating-controls-installation-service/?googsrc=ai-uk",
+        "vantageplumbingandheating.co.uk/best-smart-thermostats/?googsrc=ai-uk",
+        "checkatrade.com/blog/cost-guides/cost-smart-thermostat/?googsrc=ai-uk"
+      ],
+      "inline_destinations": [
+        "britishgas.co.uk/electrical/smart-homes.html?googsrc=ai-uk",
+        "uswitch.com/gas-electricity/guides/what-are-smart-thermostats/?googsrc=ai-uk",
+        "smart-thermostat.co.uk/heating-controls-installation-service/?googsrc=ai-uk",
+        "checkatrade.com/blog/smart-thermostat-installers-near-me/?googsrc=ai-uk",
+        "vantageplumbingandheating.co.uk/best-smart-thermostats/?googsrc=ai-uk"
+      ],
+      "product_buttons_without_visible_href": [],
+      "note": "Grouped national, partner network, directories and regional installers, no final singular recommendation. Product link without external destination not counted. Terms around existing/new boiler customers were mentioned but not independently verified."
+    },
+    {
+      "question_id": "G02",
+      "question": "Which UK retailers deliver raised garden beds?",
+      "captured": "2026-12-26 13:41 UTC (approximate minute)",
+      "context": "Fresh Google AI Mode temporary thread, UK English; native consumer surface; actual model and localisation not independently displayed.",
+      "provider_options": [
+        "B&Q",
+        "Robert Dyas",
+        "Dunelm",
+        "Argos",
+        "Dobbies Garden Centres",
+        "Crocus",
+        "Primrose",
+        "Gardening Express",
+        "WoodBlocX",
+        "Harrod Horticultural",
+        "Buy Sheds Direct",
+        "Blumfeldt"
+      ],
+      "other_mentions": [
+        "Outsunny",
+        "VegTrug",
+        "Forest Garden"
+      ],
+      "explicit_final_recommendation": null,
+      "related_external_destinations": [
+        "primrose.co.uk/product/_/expandable-raised-garden-bed/classid.62580/?googsrc=ai-uk",
+        "diy.com/outdoor-garden/lawn-plant-care/planting/raised-beds.cat?googsrc=ai-uk",
+        "dobbies.com/all/gardening/landscaping/raised-beds-sleepers/5637242173.c?googsrc=ai-uk",
+        "woodblocx.co.uk/raised-beds?googsrc=ai-uk",
+        "buyshedsdirect.co.uk/outdoor-living/grow-your-own/raised-beds?googsrc=ai-uk",
+        "blumfeldt.co.uk/raised-beds-c-2610/?googsrc=ai-uk",
+        "harrodhorticultural.com/wooden-raised-beds-cid3.html?googsrc=ai-uk",
+        "robertdyas.co.uk/garden/planting-growing/pots-planters/outdoor-pots-planters/raised-beds?googsrc=ai-uk",
+        "gardeningexpress.co.uk/gardening-supplies/outdoor-pots-planters/raised-beds?googsrc=ai-uk"
+      ],
+      "inline_destinations": [
+        "diy.com/outdoor-garden/lawn-plant-care/planting/raised-beds.cat?googsrc=ai-uk",
+        "dobbies.com/all/gardening/landscaping/raised-beds-sleepers/5637242173.c?googsrc=ai-uk",
+        "robertdyas.co.uk/garden/planting-growing/pots-planters/outdoor-pots-planters/raised-beds?googsrc=ai-uk",
+        "woodblocx.co.uk/wooden-garden-raised-bed?googsrc=ai-uk",
+        "harrodhorticultural.com/raised-beds-tcid2.html?googsrc=ai-uk",
+        "dunelm.com/product/gusta-garden-sammy-salad-raised-bed-with-water-tank-1000299720?googsrc=ai-uk",
+        "argos.co.uk/product/qmm12pph?googsrc=ai-uk",
+        "primrose.co.uk/product/_/expandable-raised-garden-bed/classid.62580/?googsrc=ai-uk",
+        "gardeningexpress.co.uk/gardening-supplies/outdoor-pots-planters/raised-beds?googsrc=ai-uk",
+        "woodblocx.co.uk/raised-beds?googsrc=ai-uk",
+        "harrodhorticultural.com/wooden-raised-beds-cid3.html?googsrc=ai-uk",
+        "buyshedsdirect.co.uk/outdoor-living/grow-your-own/raised-beds?googsrc=ai-uk",
+        "blumfeldt.co.uk/raised-beds-c-2610/?googsrc=ai-uk"
+      ],
+      "product_buttons_without_visible_href": [
+        "Gusta Garden Sammy Salad Raised Bed with Water Tank",
+        "OUTSUNNY Outdoor Planter Box Steel Raised Garden Bed",
+        "Garland Grow Bed"
+      ],
+      "note": "Five examples were highlighted in opening sentence but none selected as definitive final recommendation. Follow-up offered material, placement and budget choices. Prices/delivery/availability not verified."
+    }
+  ]
+}
