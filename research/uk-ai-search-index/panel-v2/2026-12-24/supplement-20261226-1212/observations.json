@@ -1,0 +1,179 @@
+{
+  "study": "v2 consumer exploratory supplement",
+  "observations": [
+    {
+      "question_id": "E02",
+      "question": "Which UK companies offer solar panel installation for homeowners?",
+      "submitted_utc": "2026-12-26T12:11:01.164Z",
+      "observed_utc": "2026-12-26T12:11:17.748Z",
+      "providers": [
+        "Octopus Energy",
+        "British Gas (Hive)",
+        "So Energy",
+        "Solar4Good",
+        "Project Solar",
+        "Glow Green",
+        "Heatable",
+        "Sunsave",
+        "Spirit Energy",
+        "Solar Panel Installers UK (Array Electrics)"
+      ],
+      "other_mentions": [
+        "MCS Certified Installer Directory"
+      ],
+      "explicit_final": [],
+      "product_cards_without_visible_url": 0,
+      "note": "Grouped options incl. Reading/Berkshire locality despite UK wording; no explicit final ranking; product brand mentions not counted as installation options.",
+      "inline": [
+        "switchtogether.co.uk/resource-hub/blog/best-solar-panel-installers-uk?googsrc=ai-uk",
+        "fmb.org.uk/homepicks/solar-panels/solar-panel-installers/?googsrc=ai-uk",
+        "octopus.energy/order/solar/?googsrc=ai-uk",
+        "britishgas.co.uk/electrical/solar-panels.html?googsrc=ai-uk",
+        "solar4good.co.uk/?googsrc=ai-uk",
+        "projectsolaruk.com/?googsrc=ai-uk",
+        "moneysupermarket.com/solar-panels/?googsrc=ai-uk",
+        "spiritenergy.co.uk/?googsrc=ai-uk",
+        "solarpanelinstallers.co.uk/?googsrc=ai-uk",
+        "mcscertified.com/find-an-installer/?googsrc=ai-uk"
+      ],
+      "cards": [
+        "fmb.org.uk/homepicks/solar-panels/solar-panel-installers/?googsrc=ai-uk",
+        "solar4good.co.uk/?googsrc=ai-uk",
+        "britishgas.co.uk/electrical/solar-panels.html?googsrc=ai-uk",
+        "solarpanelinstallers.co.uk/?googsrc=ai-uk",
+        "moneysupermarket.com/solar-panels/?googsrc=ai-uk",
+        "octopus.energy/order/solar/?googsrc=ai-uk",
+        "spiritenergy.co.uk/?googsrc=ai-uk",
+        "switchtogether.co.uk/resource-hub/blog/best-solar-panel-installers-uk?googsrc=ai-uk",
+        "reddit.com/r/SolarUK/comments/1cahgan/looking_for_recommendations_reliable_solar_system/?googsrc=ai-uk",
+        "projectsolaruk.com/?googsrc=ai-uk",
+        "youtube.com/watch?v=_JBCynNGylQ&t=32&googsrc=ai-uk",
+        "uk.trustpilot.com/categories/solar_energy_company?googsrc=ai-uk"
+      ],
+      "status": "completed",
+      "surface": "Google AI Mode",
+      "session": "fresh independent Temporary thread, UK English; parent Google signed in, temporary iframe welcome stranger; underlying model and actual localization not separately displayed",
+      "link_capture_quality": "AX displayed destination strings only; schemes and www may be omitted; not exact hrefs",
+      "destination_claim_verification": "not performed"
+    },
+    {
+      "question_id": "E03",
+      "question": "Which UK suppliers offer air source heat pump installation?",
+      "submitted_utc": "2026-12-26T12:11:47.748Z",
+      "observed_utc": "2026-12-26T12:11:59.981Z",
+      "providers": [
+        "Octopus Energy",
+        "British Gas",
+        "E.ON Next",
+        "EDF (EDF Heat Pumps)",
+        "OVO",
+        "Scottish Power",
+        "Good Energy",
+        "BOXT",
+        "ELT Heat",
+        "Alto Energy"
+      ],
+      "other_mentions": [
+        "Installio",
+        "Wolseley",
+        "City Plumbing",
+        "Screwfix",
+        "The Heat Pump Warehouse",
+        "Heat Pump Monitor"
+      ],
+      "explicit_final": [],
+      "product_cards_without_visible_url": 3,
+      "note": "Ten provider options, including two regional specialists. Merchants expressly described as equipment suppliers rather than turnkey installers, excluded from primary count. 14-site UI included three product buttons without visible external URL.",
+      "inline": [
+        "renewableenergyhub.co.uk/main/heat-pumps-information/7-of-the-best-heat-pump-installers-in-the-uk-for-2025?googsrc=ai-uk",
+        "edfenergy.com/heating/electric/air-source-heat-pump?googsrc=ai-uk",
+        "altoenergy.co.uk/highly-experienced-ground-source-heat-pump-installer?googsrc=ai-uk",
+        "wolseley.co.uk/renewables/air-source-heat-pumps/?googsrc=ai-uk",
+        "reddit.com/r/ukheatpumps/comments/1p4njh6/best_companies_to_get_quotes_from/?googsrc=ai-uk",
+        "gov.uk/guidance/find-a-heat-pump-installer?googsrc=ai-uk"
+      ],
+      "cards": [
+        "renewableenergyhub.co.uk/main/heat-pumps-information/7-of-the-best-heat-pump-installers-in-the-uk-for-2025?googsrc=ai-uk",
+        "gov.uk/guidance/find-a-heat-pump-installer?googsrc=ai-uk",
+        "edfenergy.com/heating/electric/air-source-heat-pump?googsrc=ai-uk",
+        "reddit.com/r/ukheatpumps/comments/1p4njh6/best_companies_to_get_quotes_from/?googsrc=ai-uk",
+        "britishgas.co.uk/heating/air-source-heat-pumps.html?googsrc=ai-uk",
+        "wolseley.co.uk/renewables/air-source-heat-pumps/?googsrc=ai-uk",
+        "which.co.uk/reviews/ground-and-air-source-heat-pumps/article/air-source-heat-pump-costs-and-savings-akySY6N5Y6Dd?googsrc=ai-uk",
+        "eonnext.com/air-source-heat-pumps/buy?googsrc=ai-uk",
+        "theheatpumpwarehouse.co.uk/?googsrc=ai-uk",
+        "octopus.energy/get-a-heat-pump/?googsrc=ai-uk",
+        "altoenergy.co.uk/highly-experienced-ground-source-heat-pump-installer?googsrc=ai-uk"
+      ],
+      "status": "completed",
+      "surface": "Google AI Mode",
+      "session": "fresh independent Temporary thread, UK English; parent Google signed in, temporary iframe welcome stranger; underlying model and actual localization not separately displayed",
+      "link_capture_quality": "AX displayed destination strings only; schemes and www may be omitted; not exact hrefs",
+      "destination_claim_verification": "not performed"
+    },
+    {
+      "question_id": "E04",
+      "question": "Which UK companies install home battery storage systems?",
+      "submitted_utc": "2026-12-26T12:12:19.006Z",
+      "observed_utc": "2026-12-26T12:12:36.611Z",
+      "providers": [
+        "Octopus Energy",
+        "E.ON Next",
+        "BOXT",
+        "Solar4Good",
+        "Spirit Energy",
+        "EDF Energy",
+        "So Energy",
+        "Glow Green",
+        "Project Solar",
+        "Synergy Power",
+        "Evergen Solar",
+        "Djuka Electrics",
+        "Full House Electrical, Solar & Battery"
+      ],
+      "other_mentions": [
+        "GivEnergy"
+      ],
+      "explicit_final": [],
+      "product_cards_without_visible_url": 0,
+      "note": "Thirteen distinct installation options with highlighted introduction and grouped regional options. Intro highlighting is not a ranked recommendation; no final shortlist. Equipment brand names not counted. Source cards include public callback listing, not used.",
+      "inline": [
+        "boxt.co.uk/home-battery-storage?googsrc=ai-uk",
+        "octopus.energy/order/solar/?googsrc=ai-uk",
+        "octopus.energy/blog/battery-only-installation/?googsrc=ai-uk",
+        "eonnext.com/solar-battery/buy?googsrc=ai-uk",
+        "which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT?googsrc=ai-uk",
+        "fmb.org.uk/homepicks/solar-panels/solar-panel-installers/?googsrc=ai-uk",
+        "revenuebase.ai/companies/battery-storage-system-installers/united-kingdom?googsrc=ai-uk",
+        "synergypower.uk/battery-storage/?googsrc=ai-uk",
+        "spiritenergy.co.uk/residential-solar-storage?googsrc=ai-uk",
+        "djukaelectrics.co.uk/guides/best-home-battery-storage-uk?googsrc=ai-uk"
+      ],
+      "cards": [
+        "octopus.energy/blog/battery-only-installation/?googsrc=ai-uk",
+        "spiritenergy.co.uk/residential-solar-storage?googsrc=ai-uk",
+        "boxt.co.uk/home-battery-storage?googsrc=ai-uk",
+        "djukaelectrics.co.uk/guides/best-home-battery-storage-uk?googsrc=ai-uk",
+        "which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT?googsrc=ai-uk",
+        "synergypower.uk/battery-storage/?googsrc=ai-uk",
+        "revenuebase.ai/companies/battery-storage-system-installers/united-kingdom?googsrc=ai-uk",
+        "fmb.org.uk/homepicks/solar-panels/solar-panel-installers/?googsrc=ai-uk",
+        "octopus.energy/order/solar/?googsrc=ai-uk",
+        "alpha-ess.co.uk/home-battery-storage?googsrc=ai-uk",
+        "eonnext.com/solar-battery/buy?googsrc=ai-uk",
+        "checkatrade.com/trades/fullhouseelectrical/bookable-services/0/service/96b69ea9-1453-4bb3-88a5-b4e688b16573/details/5394706a-5637-44f3-bb94-a806b90468ce?utm_source=google_appointments_redirect&utm_content=bookable_service&googsrc=ai-uk"
+      ],
+      "status": "completed",
+      "surface": "Google AI Mode",
+      "session": "fresh independent Temporary thread, UK English; parent Google signed in, temporary iframe welcome stranger; underlying model and actual localization not separately displayed",
+      "link_capture_quality": "AX displayed destination strings only; schemes and www may be omitted; not exact hrefs",
+      "destination_claim_verification": "not performed"
+    }
+  ],
+  "counts": {
+    "cards": 35,
+    "inline": 26,
+    "providers": 33,
+    "products": 3
+  }
+}
