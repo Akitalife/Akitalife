@@ -1,0 +1,13 @@
+question_id,candidates,recommended_entity_annotations,distinct_inline_hrefs_within_answer,explicit_ordered_buyer_shortlist
+E01,15,9,16,false
+E02,11,5,12,false
+E03,10,5,12,true
+E04,21,7,14,false
+E05,16,0,16,false
+G01,19,8,16,false
+G02,6,6,6,false
+G03,14,8,14,false
+G04,5,3,5,false
+G05,8,7,8,false
+S01,20,11,22,false
+S02,21,21,21,false
