@@ -43,6 +43,13 @@
       "type": "Protocol, not observations",
       "summary": "240 questions · 12 sectors · 2,160 planned observations; no v3 observations yet",
       "evidence_url": "https://github.com/Akitalife/Akitalife/tree/main/research/uk-ai-search-index/panel-v3-preregistered-20261226"
+    },
+    {
+      "date": "2026-12-26",
+      "label": "Consumer-answer decision analysis",
+      "type": "Reanalysis of previously recorded ChatGPT answers",
+      "summary": "12 existing first-wave answers; 11 with recommendation annotations, 162 inline destinations, 1 explicitly ordered buyer shortlist; no new observations",
+      "evidence_url": "https://github.com/Akitalife/Akitalife/tree/main/research/uk-ai-search-index/panel-v2/chatgpt-repeat-study-20261224/analysis-20261226"
     }
   ]
 }
