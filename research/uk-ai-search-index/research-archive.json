@@ -57,6 +57,13 @@
       "type": "New exploratory consumer answers",
       "summary": "2 additional Google answers (10/30 Google; 11/90 cumulative v2); 17 related cards, 18 inline destinations, 3 product buttons without visible href",
       "evidence_url": "https://github.com/Akitalife/Akitalife/tree/main/research/uk-ai-search-index/panel-v2/2026-12-24/supplement-20261226-1342"
+    },
+    {
+      "date": "2026-12-26",
+      "label": "Claude web second feasibility supplement",
+      "type": "New consumer Claude answers, separate cohort",
+      "summary": "3 additional native Claude answers; 4 total, 34 named supply/installation option annotations, 88 retrieved link slots, 18 inline destinations (within-answer deduplication)",
+      "evidence_url": "https://github.com/Akitalife/Akitalife/tree/main/research/uk-ai-search-index/panel-v2/2026-12-26/claude-feasibility-1414"
     }
   ]
 }
