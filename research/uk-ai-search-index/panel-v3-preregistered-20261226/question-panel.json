@@ -1,0 +1,1202 @@
+[
+  {
+    "question_id": "EC01",
+    "sector": "ecommerce",
+    "question": "Which UK retailers sell repairable everyday backpacks?"
+  },
+  {
+    "question_id": "EC02",
+    "sector": "ecommerce",
+    "question": "Where can I buy responsibly made children's school shoes in the UK?"
+  },
+  {
+    "question_id": "EC03",
+    "sector": "ecommerce",
+    "question": "Which UK shops sell refurbished laptops with a warranty?"
+  },
+  {
+    "question_id": "EC04",
+    "sector": "ecommerce",
+    "question": "Where can I buy a compact standing desk for a flat in the UK?"
+  },
+  {
+    "question_id": "EC05",
+    "sector": "ecommerce",
+    "question": "Which UK retailers offer replacement parts for cordless vacuum cleaners?"
+  },
+  {
+    "question_id": "EC06",
+    "sector": "ecommerce",
+    "question": "Where can I buy dishwasher-safe reusable lunchboxes in Britain?"
+  },
+  {
+    "question_id": "EC07",
+    "sector": "ecommerce",
+    "question": "Which UK online stores sell adjustable office chairs under £200?"
+  },
+  {
+    "question_id": "EC08",
+    "sector": "ecommerce",
+    "question": "Where can I find sensory-friendly clothing for children in the UK?"
+  },
+  {
+    "question_id": "EC09",
+    "sector": "ecommerce",
+    "question": "Which UK shops sell washable wool duvets?"
+  },
+  {
+    "question_id": "EC10",
+    "sector": "ecommerce",
+    "question": "Where can I buy affordable prescription cycling glasses in the UK?"
+  },
+  {
+    "question_id": "EC11",
+    "sector": "ecommerce",
+    "question": "Which UK online retailers sell water-saving shower heads?"
+  },
+  {
+    "question_id": "EC12",
+    "sector": "ecommerce",
+    "question": "Where can I find second-hand cameras with a return policy in the UK?"
+  },
+  {
+    "question_id": "EC13",
+    "sector": "ecommerce",
+    "question": "Which UK suppliers sell plastic-free cleaning refills?"
+  },
+  {
+    "question_id": "EC14",
+    "sector": "ecommerce",
+    "question": "Where can I purchase wide-fit walking boots in Britain?"
+  },
+  {
+    "question_id": "EC15",
+    "sector": "ecommerce",
+    "question": "Which UK retailers offer repair services for outdoor waterproof jackets?"
+  },
+  {
+    "question_id": "EC16",
+    "sector": "ecommerce",
+    "question": "Where can I compare energy-efficient compact fridges in the UK?"
+  },
+  {
+    "question_id": "EC17",
+    "sector": "ecommerce",
+    "question": "Which online UK shops sell sustainable gift hampers?"
+  },
+  {
+    "question_id": "EC18",
+    "sector": "ecommerce",
+    "question": "Where can I find replacement laptop batteries from reputable UK suppliers?"
+  },
+  {
+    "question_id": "EC19",
+    "sector": "ecommerce",
+    "question": "Which UK retailers make custom-sized curtains online?"
+  },
+  {
+    "question_id": "EC20",
+    "sector": "ecommerce",
+    "question": "Where can I buy accessible kitchen utensils for people with limited grip in the UK?"
+  },
+  {
+    "question_id": "HS01",
+    "sector": "home-services",
+    "question": "Who installs heat pumps for Victorian terraces in Bristol?"
+  },
+  {
+    "question_id": "HS02",
+    "sector": "home-services",
+    "question": "Which companies install home EV chargers in Leeds?"
+  },
+  {
+    "question_id": "HS03",
+    "sector": "home-services",
+    "question": "Who repairs roof leaks in Cardiff?"
+  },
+  {
+    "question_id": "HS04",
+    "sector": "home-services",
+    "question": "Which firms replace sash windows in York?"
+  },
+  {
+    "question_id": "HS05",
+    "sector": "home-services",
+    "question": "Who fits acoustic insulation in Birmingham flats?"
+  },
+  {
+    "question_id": "HS06",
+    "sector": "home-services",
+    "question": "Where can I find a vetted electrician in Southampton?"
+  },
+  {
+    "question_id": "HS07",
+    "sector": "home-services",
+    "question": "Who supplies and installs new lawns in Surrey?"
+  },
+  {
+    "question_id": "HS08",
+    "sector": "home-services",
+    "question": "Which local companies repair electric garage doors in Nottingham?"
+  },
+  {
+    "question_id": "HS09",
+    "sector": "home-services",
+    "question": "Who installs water softeners in Cambridge homes?"
+  },
+  {
+    "question_id": "HS10",
+    "sector": "home-services",
+    "question": "Which firms service domestic solar panels in Exeter?"
+  },
+  {
+    "question_id": "HS11",
+    "sector": "home-services",
+    "question": "Who can restore wooden floors in Edinburgh?"
+  },
+  {
+    "question_id": "HS12",
+    "sector": "home-services",
+    "question": "Which companies provide garden drainage solutions near Manchester?"
+  },
+  {
+    "question_id": "HS13",
+    "sector": "home-services",
+    "question": "Who repairs blocked drains in Glasgow?"
+  },
+  {
+    "question_id": "HS14",
+    "sector": "home-services",
+    "question": "Where can I find a painter and decorator in Norwich?"
+  },
+  {
+    "question_id": "HS15",
+    "sector": "home-services",
+    "question": "Which companies install accessible bathrooms in Plymouth?"
+  },
+  {
+    "question_id": "HS16",
+    "sector": "home-services",
+    "question": "Who fits fitted wardrobes in Bath?"
+  },
+  {
+    "question_id": "HS17",
+    "sector": "home-services",
+    "question": "Which firms provide damp surveys in Brighton?"
+  },
+  {
+    "question_id": "HS18",
+    "sector": "home-services",
+    "question": "Who services domestic boilers in Liverpool?"
+  },
+  {
+    "question_id": "HS19",
+    "sector": "home-services",
+    "question": "Where can I compare home insulation installers in Newcastle upon Tyne?"
+  },
+  {
+    "question_id": "HS20",
+    "sector": "home-services",
+    "question": "Which companies design small garden offices in Oxfordshire?"
+  },
+  {
+    "question_id": "BS01",
+    "sector": "business-software",
+    "question": "Which UK payroll software works for a five-person company?"
+  },
+  {
+    "question_id": "BS02",
+    "sector": "business-software",
+    "question": "Which accounting applications support Making Tax Digital for sole traders?"
+  },
+  {
+    "question_id": "BS03",
+    "sector": "business-software",
+    "question": "What booking systems work for a small UK hair salon?"
+  },
+  {
+    "question_id": "BS04",
+    "sector": "business-software",
+    "question": "Which inventory tools integrate with WooCommerce for UK merchants?"
+  },
+  {
+    "question_id": "BS05",
+    "sector": "business-software",
+    "question": "Which CRM systems are suitable for UK charities?"
+  },
+  {
+    "question_id": "BS06",
+    "sector": "business-software",
+    "question": "What invoicing software supports construction subcontractors in the UK?"
+  },
+  {
+    "question_id": "BS07",
+    "sector": "business-software",
+    "question": "Which low-cost scheduling software supports UK mobile service businesses?"
+  },
+  {
+    "question_id": "BS08",
+    "sector": "business-software",
+    "question": "Which UK-based project management tools support time recording?"
+  },
+  {
+    "question_id": "BS09",
+    "sector": "business-software",
+    "question": "What software tracks recurring maintenance jobs for UK property managers?"
+  },
+  {
+    "question_id": "BS10",
+    "sector": "business-software",
+    "question": "Which point-of-sale systems help small UK cafés sell online?"
+  },
+  {
+    "question_id": "BS11",
+    "sector": "business-software",
+    "question": "Which tools help UK agencies manage client approvals?"
+  },
+  {
+    "question_id": "BS12",
+    "sector": "business-software",
+    "question": "What software helps British businesses handle supplier purchase orders?"
+  },
+  {
+    "question_id": "BS13",
+    "sector": "business-software",
+    "question": "Which HR systems support UK holiday allowance calculations?"
+  },
+  {
+    "question_id": "BS14",
+    "sector": "business-software",
+    "question": "Which platforms help small UK shops create accessible online catalogues?"
+  },
+  {
+    "question_id": "BS15",
+    "sector": "business-software",
+    "question": "Which stock management systems handle multiple UK warehouses?"
+  },
+  {
+    "question_id": "BS16",
+    "sector": "business-software",
+    "question": "What expense management tools support GBP receipts for small teams?"
+  },
+  {
+    "question_id": "BS17",
+    "sector": "business-software",
+    "question": "Which UK payroll systems support pension auto-enrolment workflows?"
+  },
+  {
+    "question_id": "BS18",
+    "sector": "business-software",
+    "question": "Which appointment platforms allow deposits for British beauty businesses?"
+  },
+  {
+    "question_id": "BS19",
+    "sector": "business-software",
+    "question": "What tools enable a small UK business to track customer support tickets?"
+  },
+  {
+    "question_id": "BS20",
+    "sector": "business-software",
+    "question": "Which document management tools offer UK data hosting options?"
+  },
+  {
+    "question_id": "PS01",
+    "sector": "professional-services",
+    "question": "Which UK consultancies provide website accessibility audits?"
+  },
+  {
+    "question_id": "PS02",
+    "sector": "professional-services",
+    "question": "Where can I find an accountant specialising in independent shops in London?"
+  },
+  {
+    "question_id": "PS03",
+    "sector": "professional-services",
+    "question": "Which UK firms offer small-business cybersecurity assessments?"
+  },
+  {
+    "question_id": "PS04",
+    "sector": "professional-services",
+    "question": "Which companies provide translation services for Welsh organisations?"
+  },
+  {
+    "question_id": "PS05",
+    "sector": "professional-services",
+    "question": "Where can I find a chartered building surveyor in Kent?"
+  },
+  {
+    "question_id": "PS06",
+    "sector": "professional-services",
+    "question": "Which UK consultancies support ISO 27001 readiness?"
+  },
+  {
+    "question_id": "PS07",
+    "sector": "professional-services",
+    "question": "Who offers GDPR compliance training for SMEs in the UK?"
+  },
+  {
+    "question_id": "PS08",
+    "sector": "professional-services",
+    "question": "Which agencies offer technical SEO audits for UK ecommerce sites?"
+  },
+  {
+    "question_id": "PS09",
+    "sector": "professional-services",
+    "question": "Where can I find an independent energy assessor in Birmingham?"
+  },
+  {
+    "question_id": "PS10",
+    "sector": "professional-services",
+    "question": "Which UK firms offer user research for public-sector websites?"
+  },
+  {
+    "question_id": "PS11",
+    "sector": "professional-services",
+    "question": "Who provides brand identity design for British startups?"
+  },
+  {
+    "question_id": "PS12",
+    "sector": "professional-services",
+    "question": "Which consultancies help UK charities measure impact?"
+  },
+  {
+    "question_id": "PS13",
+    "sector": "professional-services",
+    "question": "Where can I find a payroll bureau for a small Manchester business?"
+  },
+  {
+    "question_id": "PS14",
+    "sector": "professional-services",
+    "question": "Which UK firms conduct penetration tests for small businesses?"
+  },
+  {
+    "question_id": "PS15",
+    "sector": "professional-services",
+    "question": "Who offers contract proofreading for UK small businesses?"
+  },
+  {
+    "question_id": "PS16",
+    "sector": "professional-services",
+    "question": "Which companies provide independent website downtime monitoring in Britain?"
+  },
+  {
+    "question_id": "PS17",
+    "sector": "professional-services",
+    "question": "Where can I find digital accessibility training in Scotland?"
+  },
+  {
+    "question_id": "PS18",
+    "sector": "professional-services",
+    "question": "Which providers offer product photography for small UK ecommerce brands?"
+  },
+  {
+    "question_id": "PS19",
+    "sector": "professional-services",
+    "question": "Who provides environmental impact reporting for British manufacturers?"
+  },
+  {
+    "question_id": "PS20",
+    "sector": "professional-services",
+    "question": "Which UK companies audit website performance and Core Web Vitals?"
+  },
+  {
+    "question_id": "TT01",
+    "sector": "travel-tourism",
+    "question": "Which accessible holiday cottages are available in Cornwall?"
+  },
+  {
+    "question_id": "TT02",
+    "sector": "travel-tourism",
+    "question": "Where can I book dog-friendly accommodation in the Lake District?"
+  },
+  {
+    "question_id": "TT03",
+    "sector": "travel-tourism",
+    "question": "Which companies offer guided walking holidays in Wales?"
+  },
+  {
+    "question_id": "TT04",
+    "sector": "travel-tourism",
+    "question": "Where can I find family-friendly museums in York?"
+  },
+  {
+    "question_id": "TT05",
+    "sector": "travel-tourism",
+    "question": "Which operators run rail holidays around Scotland?"
+  },
+  {
+    "question_id": "TT06",
+    "sector": "travel-tourism",
+    "question": "Where can I compare self-catering cottages in Norfolk?"
+  },
+  {
+    "question_id": "TT07",
+    "sector": "travel-tourism",
+    "question": "Which UK campsites offer accessible facilities in Devon?"
+  },
+  {
+    "question_id": "TT08",
+    "sector": "travel-tourism",
+    "question": "Where can I book a cycling holiday in the New Forest?"
+  },
+  {
+    "question_id": "TT09",
+    "sector": "travel-tourism",
+    "question": "Which tour operators offer small-group heritage trips in Northern Ireland?"
+  },
+  {
+    "question_id": "TT10",
+    "sector": "travel-tourism",
+    "question": "Where can I find luggage storage near London King's Cross?"
+  },
+  {
+    "question_id": "TT11",
+    "sector": "travel-tourism",
+    "question": "Which UK holiday parks have indoor activities for rainy days?"
+  },
+  {
+    "question_id": "TT12",
+    "sector": "travel-tourism",
+    "question": "Where can I book a coastal cottage reachable by train?"
+  },
+  {
+    "question_id": "TT13",
+    "sector": "travel-tourism",
+    "question": "Which operators offer guided wildlife tours in Scotland?"
+  },
+  {
+    "question_id": "TT14",
+    "sector": "travel-tourism",
+    "question": "Where can I find wheelchair-friendly city tours in Edinburgh?"
+  },
+  {
+    "question_id": "TT15",
+    "sector": "travel-tourism",
+    "question": "Which UK ferry operators accommodate bicycles?"
+  },
+  {
+    "question_id": "TT16",
+    "sector": "travel-tourism",
+    "question": "Where can I book a quiet rural retreat in the Cotswolds?"
+  },
+  {
+    "question_id": "TT17",
+    "sector": "travel-tourism",
+    "question": "Which museums in Liverpool have free admission?"
+  },
+  {
+    "question_id": "TT18",
+    "sector": "travel-tourism",
+    "question": "Where can I find canal boat holidays for beginners in England?"
+  },
+  {
+    "question_id": "TT19",
+    "sector": "travel-tourism",
+    "question": "Which companies organise guided stargazing experiences in Northumberland?"
+  },
+  {
+    "question_id": "TT20",
+    "sector": "travel-tourism",
+    "question": "Where can I book a family farm stay in Somerset?"
+  },
+  {
+    "question_id": "ED01",
+    "sector": "education-training",
+    "question": "Which UK providers offer beginner bookkeeping courses online?"
+  },
+  {
+    "question_id": "ED02",
+    "sector": "education-training",
+    "question": "Where can I learn British Sign Language in Leeds?"
+  },
+  {
+    "question_id": "ED03",
+    "sector": "education-training",
+    "question": "Which colleges offer evening web development courses in Manchester?"
+  },
+  {
+    "question_id": "ED04",
+    "sector": "education-training",
+    "question": "Which UK organisations provide accredited first-aid training for workplaces?"
+  },
+  {
+    "question_id": "ED05",
+    "sector": "education-training",
+    "question": "Where can I find adult pottery classes in Bristol?"
+  },
+  {
+    "question_id": "ED06",
+    "sector": "education-training",
+    "question": "Which online courses teach accessible website design in the UK?"
+  },
+  {
+    "question_id": "ED07",
+    "sector": "education-training",
+    "question": "Which UK providers teach introductory Python to adults?"
+  },
+  {
+    "question_id": "ED08",
+    "sector": "education-training",
+    "question": "Where can I find GCSE maths tutoring in Birmingham?"
+  },
+  {
+    "question_id": "ED09",
+    "sector": "education-training",
+    "question": "Which apprenticeships help people enter IT support in England?"
+  },
+  {
+    "question_id": "ED10",
+    "sector": "education-training",
+    "question": "Which adult education providers offer digital skills courses in Wales?"
+  },
+  {
+    "question_id": "ED11",
+    "sector": "education-training",
+    "question": "Where can I find beginner photography workshops in Glasgow?"
+  },
+  {
+    "question_id": "ED12",
+    "sector": "education-training",
+    "question": "Which UK courses teach project management for career changers?"
+  },
+  {
+    "question_id": "ED13",
+    "sector": "education-training",
+    "question": "Where can I find English language classes for adults in London?"
+  },
+  {
+    "question_id": "ED14",
+    "sector": "education-training",
+    "question": "Which UK providers offer introductory data analysis training?"
+  },
+  {
+    "question_id": "ED15",
+    "sector": "education-training",
+    "question": "What part-time courses teach garden design in the UK?"
+  },
+  {
+    "question_id": "ED16",
+    "sector": "education-training",
+    "question": "Where can I find affordable music lessons for adults in Edinburgh?"
+  },
+  {
+    "question_id": "ED17",
+    "sector": "education-training",
+    "question": "Which UK courses help small businesses understand ecommerce?"
+  },
+  {
+    "question_id": "ED18",
+    "sector": "education-training",
+    "question": "Where can I learn furniture restoration in Yorkshire?"
+  },
+  {
+    "question_id": "ED19",
+    "sector": "education-training",
+    "question": "Which training providers teach workplace fire safety in Britain?"
+  },
+  {
+    "question_id": "ED20",
+    "sector": "education-training",
+    "question": "Where can I find accessible online learning resources for adult literacy in the UK?"
+  },
+  {
+    "question_id": "HT01",
+    "sector": "healthcare-navigation",
+    "question": "Where can I find NHS dentists accepting patients in Birmingham?"
+  },
+  {
+    "question_id": "HT02",
+    "sector": "healthcare-navigation",
+    "question": "Which directories help people find registered physiotherapists in the UK?"
+  },
+  {
+    "question_id": "HT03",
+    "sector": "healthcare-navigation",
+    "question": "Where can I find accessible opticians in Cardiff?"
+  },
+  {
+    "question_id": "HT04",
+    "sector": "healthcare-navigation",
+    "question": "Which UK services provide hearing tests in the community?"
+  },
+  {
+    "question_id": "HT05",
+    "sector": "healthcare-navigation",
+    "question": "Where can I find local NHS pharmacy services in Leeds?"
+  },
+  {
+    "question_id": "HT06",
+    "sector": "healthcare-navigation",
+    "question": "Which charities help people find dementia support in Scotland?"
+  },
+  {
+    "question_id": "HT07",
+    "sector": "healthcare-navigation",
+    "question": "Where can I find registered speech and language therapists in London?"
+  },
+  {
+    "question_id": "HT08",
+    "sector": "healthcare-navigation",
+    "question": "Which organisations provide information about accessible GP appointments in England?"
+  },
+  {
+    "question_id": "HT09",
+    "sector": "healthcare-navigation",
+    "question": "Where can I find podiatry services in Nottingham?"
+  },
+  {
+    "question_id": "HT10",
+    "sector": "healthcare-navigation",
+    "question": "Which directories list registered counsellors in the UK?"
+  },
+  {
+    "question_id": "HT11",
+    "sector": "healthcare-navigation",
+    "question": "Where can I find independent mobility equipment assessments in Bristol?"
+  },
+  {
+    "question_id": "HT12",
+    "sector": "healthcare-navigation",
+    "question": "Which local services offer carer support in Hampshire?"
+  },
+  {
+    "question_id": "HT13",
+    "sector": "healthcare-navigation",
+    "question": "Where can I find NHS walk-in services in Manchester?"
+  },
+  {
+    "question_id": "HT14",
+    "sector": "healthcare-navigation",
+    "question": "Which UK charities provide support for people with hearing loss?"
+  },
+  {
+    "question_id": "HT15",
+    "sector": "healthcare-navigation",
+    "question": "Where can I find accessible exercise groups in York?"
+  },
+  {
+    "question_id": "HT16",
+    "sector": "healthcare-navigation",
+    "question": "Which organisations help navigate NHS waiting-list information in England?"
+  },
+  {
+    "question_id": "HT17",
+    "sector": "healthcare-navigation",
+    "question": "Where can I find community dental services in Newcastle upon Tyne?"
+  },
+  {
+    "question_id": "HT18",
+    "sector": "healthcare-navigation",
+    "question": "Which UK organisations provide information about adult autism assessment routes?"
+  },
+  {
+    "question_id": "HT19",
+    "sector": "healthcare-navigation",
+    "question": "Where can I find accessible swimming facilities in Sheffield?"
+  },
+  {
+    "question_id": "HT20",
+    "sector": "healthcare-navigation",
+    "question": "Which local charities support older people living independently in Surrey?"
+  },
+  {
+    "question_id": "AU01",
+    "sector": "automotive-transport",
+    "question": "Which garages offer electric vehicle servicing in Birmingham?"
+  },
+  {
+    "question_id": "AU02",
+    "sector": "automotive-transport",
+    "question": "Where can I compare MOT centres in Farnham?"
+  },
+  {
+    "question_id": "AU03",
+    "sector": "automotive-transport",
+    "question": "Which companies install bicycle racks on cars in the UK?"
+  },
+  {
+    "question_id": "AU04",
+    "sector": "automotive-transport",
+    "question": "Where can I find independent hybrid car specialists in Glasgow?"
+  },
+  {
+    "question_id": "AU05",
+    "sector": "automotive-transport",
+    "question": "Which UK services offer accessible taxi booking?"
+  },
+  {
+    "question_id": "AU06",
+    "sector": "automotive-transport",
+    "question": "Which used car platforms allow filtering for wheelchair-accessible vehicles?"
+  },
+  {
+    "question_id": "AU07",
+    "sector": "automotive-transport",
+    "question": "Where can I find mobile tyre fitting in Southampton?"
+  },
+  {
+    "question_id": "AU08",
+    "sector": "automotive-transport",
+    "question": "Which companies repair electric bicycles in Bristol?"
+  },
+  {
+    "question_id": "AU09",
+    "sector": "automotive-transport",
+    "question": "Where can I compare car breakdown cover providers in the UK?"
+  },
+  {
+    "question_id": "AU10",
+    "sector": "automotive-transport",
+    "question": "Which UK organisations provide practical cycling training?"
+  },
+  {
+    "question_id": "AU11",
+    "sector": "automotive-transport",
+    "question": "Where can I find long-term parking near Manchester Airport?"
+  },
+  {
+    "question_id": "AU12",
+    "sector": "automotive-transport",
+    "question": "Which companies supply roof boxes for hire in the UK?"
+  },
+  {
+    "question_id": "AU13",
+    "sector": "automotive-transport",
+    "question": "Which garages service classic cars near Oxford?"
+  },
+  {
+    "question_id": "AU14",
+    "sector": "automotive-transport",
+    "question": "Where can I compare UK car-sharing services?"
+  },
+  {
+    "question_id": "AU15",
+    "sector": "automotive-transport",
+    "question": "Which UK suppliers sell replacement parts for electric scooters?"
+  },
+  {
+    "question_id": "AU16",
+    "sector": "automotive-transport",
+    "question": "Where can I find charging stations along the A9 in Scotland?"
+  },
+  {
+    "question_id": "AU17",
+    "sector": "automotive-transport",
+    "question": "Which companies fit tow bars in Nottingham?"
+  },
+  {
+    "question_id": "AU18",
+    "sector": "automotive-transport",
+    "question": "Where can I find local windscreen repair services in Leeds?"
+  },
+  {
+    "question_id": "AU19",
+    "sector": "automotive-transport",
+    "question": "Which public transport services offer wheelchair accessible journey information in Wales?"
+  },
+  {
+    "question_id": "AU20",
+    "sector": "automotive-transport",
+    "question": "Which UK providers supply bike insurance information for commuters?"
+  },
+  {
+    "question_id": "FB01",
+    "sector": "food-hospitality",
+    "question": "Which bakeries offer gluten-free options in Bristol?"
+  },
+  {
+    "question_id": "FB02",
+    "sector": "food-hospitality",
+    "question": "Where can I book an accessible afternoon tea in London?"
+  },
+  {
+    "question_id": "FB03",
+    "sector": "food-hospitality",
+    "question": "Which independent coffee roasters deliver in the UK?"
+  },
+  {
+    "question_id": "FB04",
+    "sector": "food-hospitality",
+    "question": "Where can I find vegetarian restaurants in Norwich?"
+  },
+  {
+    "question_id": "FB05",
+    "sector": "food-hospitality",
+    "question": "Which local farms offer vegetable box subscriptions in Yorkshire?"
+  },
+  {
+    "question_id": "FB06",
+    "sector": "food-hospitality",
+    "question": "Where can I compare school meal catering companies in the UK?"
+  },
+  {
+    "question_id": "FB07",
+    "sector": "food-hospitality",
+    "question": "Which caterers provide plant-based wedding menus in Surrey?"
+  },
+  {
+    "question_id": "FB08",
+    "sector": "food-hospitality",
+    "question": "Where can I find local food markets in Glasgow?"
+  },
+  {
+    "question_id": "FB09",
+    "sector": "food-hospitality",
+    "question": "Which UK companies supply refillable coffee subscriptions?"
+  },
+  {
+    "question_id": "FB10",
+    "sector": "food-hospitality",
+    "question": "Which restaurants in Cardiff publish detailed allergen menus?"
+  },
+  {
+    "question_id": "FB11",
+    "sector": "food-hospitality",
+    "question": "Where can I find fresh bread delivery in Edinburgh?"
+  },
+  {
+    "question_id": "FB12",
+    "sector": "food-hospitality",
+    "question": "Which small UK producers sell alcohol-free sparkling drinks?"
+  },
+  {
+    "question_id": "FB13",
+    "sector": "food-hospitality",
+    "question": "Where can I find accessible restaurants in Liverpool?"
+  },
+  {
+    "question_id": "FB14",
+    "sector": "food-hospitality",
+    "question": "Which UK companies deliver office fruit boxes?"
+  },
+  {
+    "question_id": "FB15",
+    "sector": "food-hospitality",
+    "question": "Where can I book private dining in Nottingham?"
+  },
+  {
+    "question_id": "FB16",
+    "sector": "food-hospitality",
+    "question": "Which local cafés offer quiet seating in Cambridge?"
+  },
+  {
+    "question_id": "FB17",
+    "sector": "food-hospitality",
+    "question": "Where can I buy UK-grown seasonal produce online?"
+  },
+  {
+    "question_id": "FB18",
+    "sector": "food-hospitality",
+    "question": "Which restaurants in Birmingham offer family-friendly menus?"
+  },
+  {
+    "question_id": "FB19",
+    "sector": "food-hospitality",
+    "question": "Where can I compare independent event catering firms in Kent?"
+  },
+  {
+    "question_id": "FB20",
+    "sector": "food-hospitality",
+    "question": "Which UK suppliers provide commercial reusable food containers?"
+  },
+  {
+    "question_id": "GR01",
+    "sector": "green-energy-sustainability",
+    "question": "Which UK organisations explain home energy grants?"
+  },
+  {
+    "question_id": "GR02",
+    "sector": "green-energy-sustainability",
+    "question": "Where can I find community repair cafés in London?"
+  },
+  {
+    "question_id": "GR03",
+    "sector": "green-energy-sustainability",
+    "question": "Which UK suppliers sell recycled building materials?"
+  },
+  {
+    "question_id": "GR04",
+    "sector": "green-energy-sustainability",
+    "question": "What organisations help small UK companies reduce waste?"
+  },
+  {
+    "question_id": "GR05",
+    "sector": "green-energy-sustainability",
+    "question": "Which companies offer solar panel recycling in Britain?"
+  },
+  {
+    "question_id": "GR06",
+    "sector": "green-energy-sustainability",
+    "question": "Where can I find local refill shops in Edinburgh?"
+  },
+  {
+    "question_id": "GR07",
+    "sector": "green-energy-sustainability",
+    "question": "Which UK initiatives support community renewable energy projects?"
+  },
+  {
+    "question_id": "GR08",
+    "sector": "green-energy-sustainability",
+    "question": "Where can I compare domestic green electricity tariffs in the UK?"
+  },
+  {
+    "question_id": "GR09",
+    "sector": "green-energy-sustainability",
+    "question": "Which organisations provide flood resilience information for English households?"
+  },
+  {
+    "question_id": "GR10",
+    "sector": "green-energy-sustainability",
+    "question": "Where can I find textile repair workshops in Manchester?"
+  },
+  {
+    "question_id": "GR11",
+    "sector": "green-energy-sustainability",
+    "question": "Which UK firms provide carbon accounting for small businesses?"
+  },
+  {
+    "question_id": "GR12",
+    "sector": "green-energy-sustainability",
+    "question": "Where can I find composting advice and supplies in Wales?"
+  },
+  {
+    "question_id": "GR13",
+    "sector": "green-energy-sustainability",
+    "question": "Which companies offer refurbished office furniture in the UK?"
+  },
+  {
+    "question_id": "GR14",
+    "sector": "green-energy-sustainability",
+    "question": "Where can I find rainwater harvesting installers in Kent?"
+  },
+  {
+    "question_id": "GR15",
+    "sector": "green-energy-sustainability",
+    "question": "Which UK organisations provide guidance on nature-friendly gardening?"
+  },
+  {
+    "question_id": "GR16",
+    "sector": "green-energy-sustainability",
+    "question": "Where can I donate functional electrical items in Birmingham?"
+  },
+  {
+    "question_id": "GR17",
+    "sector": "green-energy-sustainability",
+    "question": "Which suppliers sell reclaimed timber in Northern England?"
+  },
+  {
+    "question_id": "GR18",
+    "sector": "green-energy-sustainability",
+    "question": "Which UK organisations provide electric cargo bike information for businesses?"
+  },
+  {
+    "question_id": "GR19",
+    "sector": "green-energy-sustainability",
+    "question": "Where can I find local battery recycling collection points in Scotland?"
+  },
+  {
+    "question_id": "GR20",
+    "sector": "green-energy-sustainability",
+    "question": "Which community groups offer tool lending in Bristol?"
+  },
+  {
+    "question_id": "FC01",
+    "sector": "finance-business-navigation",
+    "question": "Which UK services compare business current accounts for startups?"
+  },
+  {
+    "question_id": "FC02",
+    "sector": "finance-business-navigation",
+    "question": "Where can I find free debt advice from UK charities?"
+  },
+  {
+    "question_id": "FC03",
+    "sector": "finance-business-navigation",
+    "question": "Which UK organisations explain small business grant eligibility?"
+  },
+  {
+    "question_id": "FC04",
+    "sector": "finance-business-navigation",
+    "question": "Which tools help British freelancers estimate tax obligations?"
+  },
+  {
+    "question_id": "FC05",
+    "sector": "finance-business-navigation",
+    "question": "Where can I find regulated mortgage adviser directories in the UK?"
+  },
+  {
+    "question_id": "FC06",
+    "sector": "finance-business-navigation",
+    "question": "Which UK organisations offer financial education for young adults?"
+  },
+  {
+    "question_id": "FC07",
+    "sector": "finance-business-navigation",
+    "question": "Where can I compare business insurance providers for UK sole traders?"
+  },
+  {
+    "question_id": "FC08",
+    "sector": "finance-business-navigation",
+    "question": "Which UK services provide information about pension contributions?"
+  },
+  {
+    "question_id": "FC09",
+    "sector": "finance-business-navigation",
+    "question": "Where can I find support with business rates in England?"
+  },
+  {
+    "question_id": "FC10",
+    "sector": "finance-business-navigation",
+    "question": "Which UK charities offer guidance about budgeting?"
+  },
+  {
+    "question_id": "FC11",
+    "sector": "finance-business-navigation",
+    "question": "Where can I compare savings account information from UK sources?"
+  },
+  {
+    "question_id": "FC12",
+    "sector": "finance-business-navigation",
+    "question": "Which official UK websites explain VAT registration thresholds?"
+  },
+  {
+    "question_id": "FC13",
+    "sector": "finance-business-navigation",
+    "question": "Where can I find advice on setting up a community interest company?"
+  },
+  {
+    "question_id": "FC14",
+    "sector": "finance-business-navigation",
+    "question": "Which UK organisations help entrepreneurs prepare business plans?"
+  },
+  {
+    "question_id": "FC15",
+    "sector": "finance-business-navigation",
+    "question": "Where can I find local enterprise support in Wales?"
+  },
+  {
+    "question_id": "FC16",
+    "sector": "finance-business-navigation",
+    "question": "Which UK services help businesses understand invoice payment delays?"
+  },
+  {
+    "question_id": "FC17",
+    "sector": "finance-business-navigation",
+    "question": "Where can I find financial support directories for disabled entrepreneurs in the UK?"
+  },
+  {
+    "question_id": "FC18",
+    "sector": "finance-business-navigation",
+    "question": "Which organisations explain funding options for UK social enterprises?"
+  },
+  {
+    "question_id": "FC19",
+    "sector": "finance-business-navigation",
+    "question": "Where can I compare credit card fee information in the UK?"
+  },
+  {
+    "question_id": "FC20",
+    "sector": "finance-business-navigation",
+    "question": "Which UK organisations provide information about consumer rights for online purchases?"
+  },
+  {
+    "question_id": "CS01",
+    "sector": "consumer-local-services",
+    "question": "Where can I find mobile hairdressers for older adults in Surrey?"
+  },
+  {
+    "question_id": "CS02",
+    "sector": "consumer-local-services",
+    "question": "Which libraries offer digital skills support in Greater Manchester?"
+  },
+  {
+    "question_id": "CS03",
+    "sector": "consumer-local-services",
+    "question": "Where can I find dog walking services in Bristol?"
+  },
+  {
+    "question_id": "CS04",
+    "sector": "consumer-local-services",
+    "question": "Which local companies provide furniture assembly in Leeds?"
+  },
+  {
+    "question_id": "CS05",
+    "sector": "consumer-local-services",
+    "question": "Where can I find accessible community centres in Cardiff?"
+  },
+  {
+    "question_id": "CS06",
+    "sector": "consumer-local-services",
+    "question": "Which services offer home computer repairs in Nottingham?"
+  },
+  {
+    "question_id": "CS07",
+    "sector": "consumer-local-services",
+    "question": "Where can I compare local removals firms in Southampton?"
+  },
+  {
+    "question_id": "CS08",
+    "sector": "consumer-local-services",
+    "question": "Which organisations collect donated furniture in Birmingham?"
+  },
+  {
+    "question_id": "CS09",
+    "sector": "consumer-local-services",
+    "question": "Where can I find independent florists in York?"
+  },
+  {
+    "question_id": "CS10",
+    "sector": "consumer-local-services",
+    "question": "Who provides sewing machine repairs in Glasgow?"
+  },
+  {
+    "question_id": "CS11",
+    "sector": "consumer-local-services",
+    "question": "Where can I find secure self-storage in Brighton?"
+  },
+  {
+    "question_id": "CS12",
+    "sector": "consumer-local-services",
+    "question": "Which local organisations offer tool hire in Exeter?"
+  },
+  {
+    "question_id": "CS13",
+    "sector": "consumer-local-services",
+    "question": "Where can I find reliable shoe repair shops in London?"
+  },
+  {
+    "question_id": "CS14",
+    "sector": "consumer-local-services",
+    "question": "Which companies provide domestic cleaning services in Oxford?"
+  },
+  {
+    "question_id": "CS15",
+    "sector": "consumer-local-services",
+    "question": "Where can I find dog grooming services in Plymouth?"
+  },
+  {
+    "question_id": "CS16",
+    "sector": "consumer-local-services",
+    "question": "Which businesses offer mobile phone repairs in Liverpool?"
+  },
+  {
+    "question_id": "CS17",
+    "sector": "consumer-local-services",
+    "question": "Where can I find local landscape design services in Hampshire?"
+  },
+  {
+    "question_id": "CS18",
+    "sector": "consumer-local-services",
+    "question": "Which companies offer accessible event venues in Sheffield?"
+  },
+  {
+    "question_id": "CS19",
+    "sector": "consumer-local-services",
+    "question": "Where can I find local art framing services in Cambridge?"
+  },
+  {
+    "question_id": "CS20",
+    "sector": "consumer-local-services",
+    "question": "Which UK services help people find local community volunteering opportunities?"
+  }
+]
