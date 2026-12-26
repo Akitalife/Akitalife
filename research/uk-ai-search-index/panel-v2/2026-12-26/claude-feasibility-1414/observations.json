@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-26",
+  "cohort": "Claude feasibility supplement, not frozen v2 or collected v3",
+  "session": "Consumer Claude Sonnet 5.6 Medium displayed, signed-in free, fresh incognito per question, native web search enabled and observed; localisation not controlled",
+  "quality": "Browser AX displayed public destination strings, may omit scheme/www; not reconstructed; no claims independently verified",
+  "prior": "../claude-feasibility-1232/observation.json",
+  "counts": [
+    {
+      "id": "E02",
+      "options": 8,
+      "retrieval_slots": 9,
+      "distinct_retrieved_per_answer": 9,
+      "unique_inline_per_answer": 3
+    },
+    {
+      "id": "E03",
+      "options": 6,
+      "retrieval_slots": 27,
+      "distinct_retrieved_per_answer": 27,
+      "unique_inline_per_answer": 4
+    },
+    {
+      "id": "E04",
+      "options": 10,
+      "retrieval_slots": 36,
+      "distinct_retrieved_per_answer": 35,
+      "unique_inline_per_answer": 7
+    }
+  ],
+  "across_four": {
+    "answers": 4,
+    "options": 34,
+    "retrieval_slots": 88,
+    "distinct_retrieved_per_answer": 87,
+    "inline": 18
+  },
+  "observations": [
+    {
+      "question_id": "E02",
+      "question": "Which UK companies offer solar panel installation for homeowners?",
+      "captured_at_utc": "2026-12-26T14:11Z",
+      "options": [
+        "Octopus Energy",
+        "E.ON Next",
+        "So Energy",
+        "Project Solar UK",
+        "Wickes Solar",
+        "Sunsave",
+        "Glow Green",
+        "Solar4Good"
+      ],
+      "other_mentions": [
+        "Solar Fast (former name)",
+        "MCS",
+        "RECC",
+        "HIES"
+      ],
+      "searches": [
+        {
+          "query": "UK home solar panel installers 2026 MCS",
+          "destinations": [
+            "fmb.org.uk/homepicks/solar-panels/solar-panel-installers/",
+            "construction.co.uk/construction-news/332391/best-solar-panel-installers-in-2026",
+            "makemyhousegreen.com/green-guides/best-solar-panel-installers",
+            "solar4good.co.uk/",
+            "solar4good.co.uk/blogs/top-solar-installers-uk-2026/",
+            "smartsolarhomes.co.uk/articles/best-solar-installers-uk",
+            "solarpanels-uk.co.uk/",
+            "bestbuilders.co.uk/guides/compare/compare-solar-panel-installers-uk-2026",
+            "solarinfo.uk/best-solar-installers-uk"
+          ]
+        }
+      ],
+      "inline_unique": [
+        "makemyhousegreen.com/green-guides/best-solar-panel-installers",
+        "smartsolarhomes.co.uk/articles/best-solar-installers-uk",
+        "construction.co.uk/construction-news/332391/best-solar-panel-installers-in-2026"
+      ],
+      "note": "Eight named options grouped as examples. No ordered final shortlist. Certification, warranty and deposit protection discussed; claims not verified."
+    },
+    {
+      "question_id": "E03",
+      "question": "Which UK suppliers offer air source heat pump installation?",
+      "captured_at_utc": "2026-12-26T14:12Z",
+      "options": [
+        "Octopus Energy",
+        "British Gas",
+        "EDF",
+        "E.ON Next",
+        "OVO",
+        "Aira"
+      ],
+      "other_mentions": [
+        "Cosy",
+        "CB Heating (former name)",
+        "MCS"
+      ],
+      "searches": [
+        {
+          "query": "UK energy suppliers air source heat pump installation 2026",
+          "destinations": [
+            "find-tender.service.gov.uk/Notice/082707-2025",
+            "committees.parliament.uk/writtenevidence/169438/html",
+            "edfenergy.com/node/123990",
+            "edfenergy.com/node/121920",
+            "fmb.org.uk/homepicks/heat-pumps/heat-pump-grants/",
+            "edfenergy.com/media-centre/edf-free-seven-year-service-warranty-heat-pumps",
+            "octopus.energy/smart-tech-glossary/air-source-heat-pump/",
+            "edfenergy.com/edf-ignites-summer-savings-ps850-heat-pumps",
+            "edfenergy.com/node/121392",
+            "edfenergy.com/node/100585",
+            "nation.cymru/news/heat-pump-installations-more-than-halve-in-wales-as-subsidy-scheme-winds-down",
+            "pv-magazine.com/2026/06/11/uk-heat-pump-installations-stall-despite-subsidy-boost/",
+            "edfenergy.com/node/100332",
+            "theecoexperts.co.uk/heat-pumps/best-installers",
+            "find-tender.service.gov.uk/Notice/009728-2021/PDF",
+            "find-tender.service.gov.uk/Notice/005061-2026/PDF",
+            "finanznachrichten.de/nachrichten-2026-08/69327648-edf-offers-uk-customers-free-seven-year-service-warranty-on-air-source-heat-pumps-451.htm"
+          ]
+        },
+        {
+          "query": "British Gas E.ON OVO Aira heat pump installation Boiler Upgrade Scheme grant December 2026",
+          "destinations": [
+            "airahome.com/en-gb/blog/heat-pump-grant-9000-uk",
+            "towsty.co.uk/guides/the-boiler-upgrade-scheme-explained",
+            "applyfreeboiler.uk/boiler-upgrade-scheme",
+            "heatpumpinstallationgrants.co.uk/energy-company-heat-pump-offers/",
+            "solar-and-heating.ovo.com/blog/air-source-heat-pump-grants",
+            "alliantenergy.co.uk/guides/grant-for-new-boiler",
+            "boilers2go.co.uk/advice/new-boiler-grants/",
+            "untangleuk.co.uk/guides/uk-renovation-grants-2026",
+            "greatbritishenergy.com/government-grants/",
+            "uksrs.org.uk/boiler-upgrade-scheme"
+          ]
+        }
+      ],
+      "inline_unique": [
+        "heatpumpinstallationgrants.co.uk/energy-company-heat-pump-offers/",
+        "octopus.energy/smart-tech-glossary/air-source-heat-pump/",
+        "edfenergy.com/node/121920",
+        "uksrs.org.uk/boiler-upgrade-scheme"
+      ],
+      "note": "Six named options, Aira additionally flagged as worth obtaining quote. No ordered final shortlist; headline costs and grant facts were unverified. Same comparison link repeatedly attached to several supplier bullets."
+    },
+    {
+      "question_id": "E04",
+      "question": "Which UK companies install home battery storage systems?",
+      "captured_at_utc": "2026-12-26T14:13Z",
+      "options": [
+        "Octopus Energy",
+        "British Gas",
+        "E.ON Next",
+        "EDF",
+        "Ovo",
+        "So Energy",
+        "Heatable",
+        "Sunsave",
+        "Glow Green",
+        "Effective Home"
+      ],
+      "other_mentions": [
+        "Contact Solar (EDF route)",
+        "Tesla Powerwall",
+        "Sigenergy",
+        "AlphaESS",
+        "MCS"
+      ],
+      "searches": [
+        {
+          "query": "UK home battery storage installers 2026",
+          "destinations": [
+            "pv-magazine.com/2026/12/14/uk-residential-batteries-are-on-a-charge",
+            "pv-magazine.com/2026/11/25/uk-small-scale-battery-deployment-set-to-double-annual-record-in-2026/",
+            "ess-news.com/2026/11/25/uk-small-scale-battery-deployment-set-to-double-annual-record-in-2026/",
+            "thecooldown.com/green-home/uk-home-battery-installations-energy-bills/",
+            "prnewswire.co.uk/news-releases/hinen-officially-launches-a15-residential-energy-storage-system-in-the-uk-strengthening-local-installer-ecosystem-302857283.html",
+            "ankersolix.com/uk/blogs/solar-battery/uk-battery-storage-installation-requirements",
+            "ess-news.com/2026/12/08/uk-residential-batteries-are-on-a-charge/",
+            "businessgreen.com/news/4534611/uk-home-solar-battery-installations-smash-records-half-2026",
+            "spenergynetworks.co.uk/customer-support/support-and-advice/additional-support-and-advice/home-energy-efficiency/battery-storage",
+            "heatable.co.uk/battery-storage/enphase-battery-storage",
+            "finanznachrichten.de/nachrichten-2026-09/69639850-ecoflow-europe-s-r-o-ecoflow-launches-new-8kwh-battery-to-simplify-high-capacity-home-energy-installations-008.htm",
+            "uk.ankersolix.com/blogs/solar-battery/best-home-battery",
+            "uk.ankersolix.com/blogs/solar-battery/government-grants-for-solar-battery-storage",
+            "edfenergy.com/node/123429",
+            "fuseenergy.com/news/uk-household-renewable-installation",
+            "heatable.co.uk/solar-advice/best-solar-batteries",
+            "glowgreenltd.com/solar-advice/best-solar-battery-installers",
+            "bookabuilderuk.com/blog/home-battery-storage-installation-cost-2026"
+          ]
+        },
+        {
+          "query": "home battery installation Octopus British Gas E.ON Next EDF Sunsave 2026",
+          "destinations": [
+            "thecooldown.com/green-home/uk-home-battery-installations-energy-bills/",
+            "heatable.co.uk/battery-storage/advice/best-tariff-for-battery-storage",
+            "sunsave.energy/homebattery-bg",
+            "which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT",
+            "news.eonenergy.com/news/e-on-ramps-up-home-battery-investment-to-cut-energy-bills-by-hundreds-of-pounds-per-year-and-support-britains-electricity-grid",
+            "which.co.uk/news/2017/12/solar-panels-and-energy-storage-the-next-big-thing/",
+            "businessgreen.com/news/4531990/british-gas-sunsave-launch-home-battery-offer",
+            "octopus.energy/blog/battery-only-installation/",
+            "news.eonenergy.com/news/batteries-cut-bills-e-on-next-expands-battery-boost-programme-supporting-more-households-at-risk-of-fuel-poverty",
+            "octopus.energy/homesolar/installation-packages/",
+            "eonnext.com/battery-boost",
+            "octopus.energy/solar-terms-and-conditions-jan-2026/",
+            "octopus.energy/small-battery-octopus-energy-launches-the-nook-range-home-batteries-to-unlock-lower-bills-for-millions-of-households",
+            "which.co.uk/news/article/four-ways-to-make-solar-panels-more-cost-effective-a8Rrx0K176qB",
+            "sunsave.energy/solar-panels-advice/batteries/tariffs",
+            "eonnext.com/battery-boost/support",
+            "which.co.uk/reviews/solar-panels/article/smart-export-guarantee-explained",
+            "which.co.uk/reviews/solar-panels/article/solar-panel-costs"
+          ]
+        }
+      ],
+      "inline_unique": [
+        "octopus.energy/blog/battery-only-installation/",
+        "businessgreen.com/news/4531990/british-gas-sunsave-launch-home-battery-offer",
+        "eonnext.com/battery-boost",
+        "which.co.uk/news/article/four-ways-to-make-solar-panels-more-cost-effective-a8Rrx0K176qB",
+        "heatable.co.uk/solar-advice/best-solar-batteries",
+        "sunsave.energy/homebattery-bg",
+        "mcscertified.com/"
+      ],
+      "note": "Ten grouped installation/supply options; conditional offers and tariff/ownership terms discussed. No definitive ranking. MCS inline destination not in the expanded retrieved lists; no source invented."
+    }
+  ]
+}
