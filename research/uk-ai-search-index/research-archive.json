@@ -50,6 +50,13 @@
       "type": "Reanalysis of previously recorded ChatGPT answers",
       "summary": "12 existing first-wave answers; 11 with recommendation annotations, 162 inline destinations, 1 explicitly ordered buyer shortlist; no new observations",
       "evidence_url": "https://github.com/Akitalife/Akitalife/tree/main/research/uk-ai-search-index/panel-v2/chatgpt-repeat-study-20261224/analysis-20261226"
+    },
+    {
+      "date": "2026-12-26",
+      "label": "Google AI Mode second supplement",
+      "type": "New exploratory consumer answers",
+      "summary": "2 additional Google answers (10/30 Google; 11/90 cumulative v2); 17 related cards, 18 inline destinations, 3 product buttons without visible href",
+      "evidence_url": "https://github.com/Akitalife/Akitalife/tree/main/research/uk-ai-search-index/panel-v2/2026-12-24/supplement-20261226-1342"
     }
   ]
 }
