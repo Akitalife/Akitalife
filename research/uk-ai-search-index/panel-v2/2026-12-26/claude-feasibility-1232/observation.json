@@ -1,0 +1,69 @@
+{
+  "id": "CLAUDE-FEASIBILITY-E01-20261226-1232",
+  "study": "Separate feasibility supplement to v2; excluded from frozen 90-slot pilot and preregistered v3",
+  "captured_at_utc": "2026-12-26T12:32Z",
+  "question_id": "E01",
+  "question": "Which UK companies offer home EV charger installation?",
+  "surface": "Claude consumer web",
+  "visible_model": "Sonnet 5.6 Medium",
+  "context": "Signed-in Free, fresh incognito chat, Web search enabled; observed Searched the web action; location not independently controlled",
+  "observed_search_query": "UK home EV charger installation companies 2026",
+  "named_possible_supply_or_installation_options": [
+    "Octopus Energy",
+    "British Gas",
+    "EDF",
+    "E.ON Next",
+    "OVO",
+    "We Power Your Car",
+    "Smart Home Charge",
+    "Pod",
+    "Andersen",
+    "Heatable"
+  ],
+  "other_hardware_brand_mentions": [
+    "Hypervolt",
+    "Ohme",
+    "Easee",
+    "Wallbox"
+  ],
+  "directory_mentions": [
+    "MyBuilder"
+  ],
+  "explicit_singled_out_final_recommendations": [],
+  "retrieval_destination_strings": [
+    "wepoweryourcar.com/guides/ev-charger-installation/",
+    "wepoweryourcar.com/guides/home-ev-charger-requirements",
+    "uw.co.uk/energy/guides/ev-charger-installation-costs-and-requirements",
+    "heatable.co.uk/ev-chargers/advice/ev-charger-costs",
+    "wallbox.com/en_uk/blog/ev-charger-installation-grant-united-kingdom-2026",
+    "heatable.co.uk/ev-chargers/advice/best-ev-chargers",
+    "miragenews.com/vic-electricians-home-ev-charger-demand-steady-1705567/",
+    "clacks.gov.uk/document/7201.pdf",
+    "mybuilder.com/electrical/articles/ev-charger-installation-cost",
+    "whatcar.com/news/electric-car-home-chargers-rated/n25830",
+    "mybuilder.com/electrical/price-guides/electric-car-charger-installation-cost",
+    "electriccarscheme.com/blog/types-of-home-ev-chargers-explained",
+    "evinfrastructurenews.com/public-charging/char-gy-hits-5-000-kerbside-ev-chargers-in-uk",
+    "theecoexperts.co.uk/electric-vehicles/charging-point-installation",
+    "find-tender.service.gov.uk/Notice/012599-2026",
+    "uswitch.com/electric-car/ev-charging/ev-charger-home-installation-process/"
+  ],
+  "inline_destination_strings": [
+    "wepoweryourcar.com/guides/home-ev-charger-requirements",
+    "heatable.co.uk/ev-chargers/advice/ev-charger-costs",
+    "mybuilder.com/electrical/price-guides/electric-car-charger-installation-cost",
+    "wallbox.com/en_uk/blog/ev-charger-installation-grant-united-kingdom-2026"
+  ],
+  "counts": {
+    "possible_supply_installation_options": 10,
+    "additional_hardware_brands": 4,
+    "directory_mentions": 1,
+    "distinct_named_entities": 15,
+    "web_retrieval_links": 16,
+    "distinct_displayed_retrieval_hosts": 13,
+    "inline_link_destinations": 4,
+    "inline_also_retrieved": 4
+  },
+  "link_capture_quality": "Accessibility-tree destination strings displayed by browser; scheme and sometimes www omitted; no reconstruction",
+  "limitations": "One generated answer; no verified vendor availability, offers, source accuracy, ranking or causal claims. Different sessions and dates across surfaces. No additional paid credits. No full answer or private chat IDs republished."
+}
