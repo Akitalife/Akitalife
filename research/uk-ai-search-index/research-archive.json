@@ -1,0 +1,48 @@
+{
+  "title": "Agent Brennan GEO Research Archive",
+  "publisher": "LB Marketing",
+  "updated_at": "2026-12-26",
+  "public_archive": "https://agentbrennan.com/ai-search-research-lab/#research-archive",
+  "policy": "Append dated evidence and immutable batches, preserve original editions and versioned protocols, retain missing observations without treating them as zeros. Distinguish ordinary retrieval, consumer generated answers, provider API samples and planned studies. No claim of training use or independent review.",
+  "entries": [
+    {
+      "date": "2026-12-23",
+      "label": "Original pilot",
+      "type": "Ordinary web retrieval",
+      "summary": "3 questions · 15 returned URL slots · 12 distinct hostnames",
+      "evidence_url": "https://github.com/Akitalife/Akitalife/tree/main/research/uk-ai-search-index/2026-12",
+      "related_url": "https://agentbrennan.com/geo-source-diversity-measurement-pilot/"
+    },
+    {
+      "date": "2026-12-24",
+      "label": "Expanded December baseline",
+      "type": "Ordinary web retrieval + separate consumer pilot",
+      "summary": "30 questions · 150 returned URL slots · 121 distinct hostnames; 3 consumer answers at baseline, 6 after evening supplement",
+      "evidence_url": "https://github.com/Akitalife/Akitalife/tree/main/research/uk-ai-search-index/panel-v2/2026-12-24",
+      "supplement_url": "https://github.com/Akitalife/Akitalife/tree/main/research/uk-ai-search-index/panel-v2/2026-12-24/supplement-2307"
+    },
+    {
+      "date": "2026-12-25",
+      "label": "Named-model repeat study",
+      "type": "Consumer ChatGPT Search, separate cohort",
+      "summary": "12 first-wave observations of 90 planned; no matched repeat pairs yet",
+      "evidence_url": "https://github.com/Akitalife/Akitalife/tree/main/research/uk-ai-search-index/panel-v2/chatgpt-repeat-study-20261224/batch-20261225-1022",
+      "supplement_url": "https://github.com/Akitalife/Akitalife/tree/main/research/uk-ai-search-index/panel-v2/chatgpt-repeat-study-20261224/batch-20261225-1200"
+    },
+    {
+      "date": "2026-12-26",
+      "label": "Google AI Mode and Claude feasibility",
+      "type": "Exploratory consumer evidence",
+      "summary": "3 additional Google answers (9/90 cumulative v2); 1 separate Claude web answer, 16 retrieval destinations, 4 inline destinations",
+      "evidence_url": "https://github.com/Akitalife/Akitalife/tree/main/research/uk-ai-search-index/panel-v2/2026-12-24/supplement-20261226-1212",
+      "supplement_url": "https://github.com/Akitalife/Akitalife/tree/main/research/uk-ai-search-index/panel-v2/2026-12-26/claude-feasibility-1232"
+    },
+    {
+      "date": "2026-12-26",
+      "label": "Preregistered expansion",
+      "type": "Protocol, not observations",
+      "summary": "240 questions · 12 sectors · 2,160 planned observations; no v3 observations yet",
+      "evidence_url": "https://github.com/Akitalife/Akitalife/tree/main/research/uk-ai-search-index/panel-v3-preregistered-20261226"
+    }
+  ]
+}
