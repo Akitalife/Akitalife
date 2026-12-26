@@ -1,0 +1,17 @@
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import {analyze} from "./analysis-core.mjs";
+const panel=JSON.parse(fs.readFileSync(new URL("question-panel.json",import.meta.url),"utf8"));
+const manifest={"chatgpt-search":{settings_id:"test-only"}};
+const base={study:"v3",question_id:panel[0].question_id,question:panel[0].question,surface:"chatgpt-search",status:"completed",settings_id:"test-only",source_urls:["https://one.example/a","https://two.example/"],recommended_entities:["Example A"],mentioned_entities:null};
+const a={...base,wave:1,utc:"2027-01-01T12:00:00Z"},b={...base,wave:2,utc:"2027-01-08T12:00:00Z",source_urls:["https://one.example/b","https://three.example/"],recommended_entities:[]};
+let empty=analyze(panel,[],{});assert.equal(empty.planned,2160);assert.equal(empty.completed,0);assert.equal(empty.pairs.length,0);
+let res=analyze(panel,[a,b],manifest);assert.equal(res.completed,2);assert.equal(res.pairs.length,1);assert.ok(Math.abs(res.pairs[0].source_urls.jaccard-1/3)<1e-9);
+assert.equal(res.pairs[0].recommended_entities.jaccard,0);assert.equal(res.pairs[0].mentioned_entities,null);
+assert.equal(res.summary[0].headline_gate,false);
+assert.equal(analyze(panel,[a,{...b,utc:"2027-01-02T12:00:00Z"}],manifest).pairs.length,0);
+assert.equal(analyze(panel,[{...a,settings_id:"different"}],manifest).completed,0);
+assert.throws(()=>analyze(panel,[a,a],manifest),/Duplicate completed/);
+assert.throws(()=>analyze(panel,[{...a,question:"not the same"}],manifest),/changed observation/);
+assert.equal(analyze(panel,[{...a,status:"quota",reason:"limit"}],manifest).attempts.length,1);
+console.log("9 synthetic regression scenarios passed. No observations collected.");
