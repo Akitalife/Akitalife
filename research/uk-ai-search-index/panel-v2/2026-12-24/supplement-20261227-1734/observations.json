@@ -1,0 +1,559 @@
+{
+  "date": "2026-12-27",
+  "cohort": "v2 exploratory consumer answer panel",
+  "cumulative": {
+    "google": 16,
+    "chatgpt_exploratory": 1,
+    "completed": 17,
+    "attempted_unverified": 2,
+    "not_run": 71,
+    "planned": 90
+  },
+  "quality": "Exact public DOM hrefs of visible external anchors; corresponding AX display strings retained (scheme and initial www omitted). Related source-card links and within-answer deduplicated inline links are distinct categories and may overlap. No session URLs, private IDs or full answer content. Model/localisation not independently displayed. No vendor claims verified.",
+  "counts": [
+    {
+      "q": "G03",
+      "named_direct_options": 11,
+      "related_link_cards": 12,
+      "distinct_inline_destinations": 12,
+      "nonlinked_product_buttons": 0,
+      "nonlinked_related_cards": 0,
+      "nonlinked_entity_buttons": 0
+    },
+    {
+      "q": "G04",
+      "named_direct_options": 8,
+      "related_link_cards": 9,
+      "distinct_inline_destinations": 7,
+      "nonlinked_product_buttons": 10,
+      "nonlinked_related_cards": 1,
+      "nonlinked_entity_buttons": 0
+    },
+    {
+      "q": "G05",
+      "named_direct_options": 11,
+      "related_link_cards": 12,
+      "distinct_inline_destinations": 11,
+      "nonlinked_product_buttons": 0,
+      "nonlinked_related_cards": 0,
+      "nonlinked_entity_buttons": 0
+    },
+    {
+      "q": "S02",
+      "named_direct_options": 9,
+      "related_link_cards": 5,
+      "distinct_inline_destinations": 20,
+      "nonlinked_product_buttons": 0,
+      "nonlinked_related_cards": 0,
+      "nonlinked_entity_buttons": 0
+    },
+    {
+      "q": "S03",
+      "named_direct_options": 7,
+      "related_link_cards": 8,
+      "distinct_inline_destinations": 7,
+      "nonlinked_product_buttons": 0,
+      "nonlinked_related_cards": 0,
+      "nonlinked_entity_buttons": 0
+    },
+    {
+      "q": "S04",
+      "named_direct_options": 5,
+      "related_link_cards": 13,
+      "distinct_inline_destinations": 10,
+      "nonlinked_product_buttons": 0,
+      "nonlinked_related_cards": 0,
+      "nonlinked_entity_buttons": 5
+    }
+  ],
+  "totals": {
+    "named_direct_options": 51,
+    "related_link_cards": 59,
+    "distinct_inline_destinations": 67,
+    "nonlinked_product_buttons": 10,
+    "nonlinked_related_cards": 1,
+    "nonlinked_entity_buttons": 5
+  },
+  "observations": [
+    {
+      "question_id": "G03",
+      "question": "Which UK retailers sell garden water butts online?",
+      "captured": "2026-12-27T17:23:42.075Z",
+      "context": "Fresh Google AI Mode temporary thread for each frozen question, en-GB; native consumer surface, actual model and physical localisation not independently displayed. Source cards expanded; exact visible external DOM hrefs matched to AX destination strings. No vendor claims, prices or availability independently verified.",
+      "provider_options": [
+        "Water Butts Direct",
+        "EvenGreener",
+        "Water Butts Online",
+        "SaveWater.co.uk",
+        "B&Q",
+        "Screwfix",
+        "Wickes",
+        "Argos",
+        "Robert Dyas",
+        "Crocus",
+        "RHS Plants"
+      ],
+      "explicit_final_recommendation": null,
+      "related_external_destinations": [
+        "waterbuttsonline.co.uk/?googsrc=ai-uk",
+        "evengreener.com/collections/bestselling-water-butts?googsrc=ai-uk",
+        "waterbuttsdirect.co.uk/all-water-butts?googsrc=ai-uk",
+        "diy.com/outdoor-garden/watering/rainwater-harvesting/water-butts.cat?googsrc=ai-uk",
+        "screwfix.com/c/outdoor-gardening/water-butts/cat1660006?googsrc=ai-uk",
+        "rhs.crocdn.co.uk/products/_/water-butts/plcid.912/?googsrc=ai-uk",
+        "waterbuttsdirect.co.uk/?googsrc=ai-uk",
+        "wickes.co.uk/Products/Garden+Outdoor-Landscaping/Garden-Watering-Systems+Irrigation-Systems/Water-Butts+Accessories/c/1000759?googsrc=ai-uk",
+        "savewater.co.uk/?googsrc=ai-uk",
+        "crocus.co.uk/products/_/the-tool-shed/water-butts/plcid.767/plcid.780/?googsrc=ai-uk",
+        "argos.co.uk/browse/garden-and-diy/hoses-and-garden-watering/water-butts/c:29512/?googsrc=ai-uk",
+        "diy.com/outdoor-garden/watering.cat?Brand=N/A&Brand=moorle&Brand=Warmer&Volume=100..200&googsrc=ai-uk"
+      ],
+      "inline_destinations": [
+        "waterbuttsdirect.co.uk/all-water-butts?googsrc=ai-uk",
+        "waterbuttsdirect.co.uk/?googsrc=ai-uk",
+        "evengreener.com/collections/bestselling-water-butts?googsrc=ai-uk",
+        "waterbuttsonline.co.uk/?googsrc=ai-uk",
+        "savewater.co.uk/?googsrc=ai-uk",
+        "diy.com/outdoor-garden/watering/rainwater-harvesting/water-butts.cat?googsrc=ai-uk",
+        "screwfix.com/c/outdoor-gardening/water-butts/cat1660006?googsrc=ai-uk",
+        "wickes.co.uk/Products/Garden+Outdoor-Landscaping/Garden-Watering-Systems+Irrigation-Systems/Water-Butts+Accessories/c/1000759?googsrc=ai-uk",
+        "argos.co.uk/browse/garden-and-diy/hoses-and-garden-watering/water-butts/c:29512/?googsrc=ai-uk",
+        "robertdyas.co.uk/charles-bentley-100l-slimline-water-butt-set-including-tap-with-stand-and-filler-kit?googsrc=ai-uk",
+        "crocus.co.uk/products/_/the-tool-shed/water-butts/plcid.767/plcid.780/?googsrc=ai-uk",
+        "rhs.crocdn.co.uk/products/_/water-butts/plcid.912/?googsrc=ai-uk"
+      ],
+      "related_exact_hrefs": [
+        "https://www.waterbuttsonline.co.uk/?googsrc=ai-uk",
+        "https://evengreener.com/collections/bestselling-water-butts?googsrc=ai-uk",
+        "https://www.waterbuttsdirect.co.uk/all-water-butts?googsrc=ai-uk",
+        "https://www.diy.com/outdoor-garden/watering/rainwater-harvesting/water-butts.cat?googsrc=ai-uk",
+        "https://www.screwfix.com/c/outdoor-gardening/water-butts/cat1660006?googsrc=ai-uk",
+        "https://rhs.crocdn.co.uk/products/_/water-butts/plcid.912/?googsrc=ai-uk",
+        "https://www.waterbuttsdirect.co.uk/?googsrc=ai-uk",
+        "https://www.wickes.co.uk/Products/Garden+Outdoor-Landscaping/Garden-Watering-Systems+Irrigation-Systems/Water-Butts+Accessories/c/1000759?googsrc=ai-uk",
+        "https://savewater.co.uk/?googsrc=ai-uk",
+        "https://www.crocus.co.uk/products/_/the-tool-shed/water-butts/plcid.767/plcid.780/?googsrc=ai-uk",
+        "https://www.argos.co.uk/browse/garden-and-diy/hoses-and-garden-watering/water-butts/c:29512/?googsrc=ai-uk",
+        "https://www.diy.com/outdoor-garden/watering.cat?Brand=N/A&Brand=moorle&Brand=Warmer&Volume=100..200&googsrc=ai-uk"
+      ],
+      "inline_exact_hrefs": [
+        "https://www.waterbuttsdirect.co.uk/all-water-butts?googsrc=ai-uk",
+        "https://www.waterbuttsdirect.co.uk/?googsrc=ai-uk",
+        "https://evengreener.com/collections/bestselling-water-butts?googsrc=ai-uk",
+        "https://www.waterbuttsonline.co.uk/?googsrc=ai-uk",
+        "https://savewater.co.uk/?googsrc=ai-uk",
+        "https://www.diy.com/outdoor-garden/watering/rainwater-harvesting/water-butts.cat?googsrc=ai-uk",
+        "https://www.screwfix.com/c/outdoor-gardening/water-butts/cat1660006?googsrc=ai-uk",
+        "https://www.wickes.co.uk/Products/Garden+Outdoor-Landscaping/Garden-Watering-Systems+Irrigation-Systems/Water-Butts+Accessories/c/1000759?googsrc=ai-uk",
+        "https://www.argos.co.uk/browse/garden-and-diy/hoses-and-garden-watering/water-butts/c:29512/?googsrc=ai-uk",
+        "https://www.robertdyas.co.uk/charles-bentley-100l-slimline-water-butt-set-including-tap-with-stand-and-filler-kit?googsrc=ai-uk",
+        "https://www.crocus.co.uk/products/_/the-tool-shed/water-butts/plcid.767/plcid.780/?googsrc=ai-uk",
+        "https://rhs.crocdn.co.uk/products/_/water-butts/plcid.912/?googsrc=ai-uk"
+      ],
+      "product_buttons_without_visible_href": [],
+      "note": "Grouped specialists, high street and garden centres; comparison table emphasizes range, convenience and aesthetics. No final single recommendation."
+    },
+    {
+      "question_id": "G04",
+      "question": "Which UK companies deliver wildflower seed mixes for gardens?",
+      "captured": "2026-12-27T17:25:34.897Z",
+      "context": "Fresh Google AI Mode temporary thread for each frozen question, en-GB; native consumer surface, actual model and physical localisation not independently displayed. Source cards expanded; exact visible external DOM hrefs matched to AX destination strings. No vendor claims, prices or availability independently verified.",
+      "provider_options": [
+        "Emorsgate Seeds",
+        "Meadowmania",
+        "Naturescape",
+        "Landlife Wildflowers",
+        "Kent Wildflower Seeds",
+        "British Wildflower Seeds",
+        "Kings Seeds",
+        "Suttons"
+      ],
+      "explicit_final_recommendation": null,
+      "related_external_destinations": [
+        "meadowmania.co.uk/?googsrc=ai-uk",
+        "wildseed.co.uk/?googsrc=ai-uk",
+        "naturescape.co.uk/?googsrc=ai-uk",
+        "kingsseeds.com/flower-seeds-wildflower-mixes?googsrc=ai-uk",
+        "britishwildflowermeadowseeds.co.uk/?googsrc=ai-uk",
+        "wildflower.co.uk/products/wildflower-seed-mixtures/100-wildflower-seed-mixtures/?googsrc=ai-uk",
+        "kentwildflowerseeds.co.uk/?googsrc=ai-uk",
+        "wildflower.co.uk/products/wildflower-seed-mixtures/all-wildflower-seed-mixtures/?googsrc=ai-uk",
+        "meadowmania.co.uk/collections/wildflower-seed?googsrc=ai-uk"
+      ],
+      "inline_destinations": [
+        "wildseed.co.uk/?googsrc=ai-uk",
+        "meadowmania.co.uk/?googsrc=ai-uk",
+        "naturescape.co.uk/?googsrc=ai-uk",
+        "wildflower.co.uk/products/wildflower-seed-mixtures/100-wildflower-seed-mixtures/?googsrc=ai-uk",
+        "kentwildflowerseeds.co.uk/?googsrc=ai-uk",
+        "britishwildflowermeadowseeds.co.uk/?googsrc=ai-uk",
+        "kingsseeds.com/flower-seeds-wildflower-mixes?googsrc=ai-uk"
+      ],
+      "related_exact_hrefs": [
+        "https://meadowmania.co.uk/?googsrc=ai-uk",
+        "https://wildseed.co.uk/?googsrc=ai-uk",
+        "https://www.naturescape.co.uk/?googsrc=ai-uk",
+        "https://www.kingsseeds.com/flower-seeds-wildflower-mixes?googsrc=ai-uk",
+        "https://britishwildflowermeadowseeds.co.uk/?googsrc=ai-uk",
+        "https://www.wildflower.co.uk/products/wildflower-seed-mixtures/100-wildflower-seed-mixtures/?googsrc=ai-uk",
+        "https://kentwildflowerseeds.co.uk/?googsrc=ai-uk",
+        "https://www.wildflower.co.uk/products/wildflower-seed-mixtures/all-wildflower-seed-mixtures/?googsrc=ai-uk",
+        "https://meadowmania.co.uk/collections/wildflower-seed?googsrc=ai-uk"
+      ],
+      "inline_exact_hrefs": [
+        "https://wildseed.co.uk/?googsrc=ai-uk",
+        "https://meadowmania.co.uk/?googsrc=ai-uk",
+        "https://www.naturescape.co.uk/?googsrc=ai-uk",
+        "https://www.wildflower.co.uk/products/wildflower-seed-mixtures/100-wildflower-seed-mixtures/?googsrc=ai-uk",
+        "https://kentwildflowerseeds.co.uk/?googsrc=ai-uk",
+        "https://britishwildflowermeadowseeds.co.uk/?googsrc=ai-uk",
+        "https://www.kingsseeds.com/flower-seeds-wildflower-mixes?googsrc=ai-uk"
+      ],
+      "product_buttons_without_visible_href": [
+        "Native Traditional British 100% Wildflower Seed Mix 50g (Meadowmania)",
+        "100g Traditional Meadow Wildflower Seeds LW1P (Landlife Wildflowers)",
+        "Native British Wildflower Seed Mix For Clay Soil 100g (Meadowmania)",
+        "Suttons Fragrant Flowers Mix Seeds",
+        "Marshalls Unwins Easy Wildflowers 1.2kg",
+        "Meadowmat Cottage Garden Seed Mix",
+        "Garden Lawncare Guy UK Native Wild Flower Seeds Mix",
+        "10g Dry, Sandy and Loam Soils Wildflower Seeds LW3P 100% Landlife Wildflowers",
+        "UK Wildflower Seed Mix Viva La Bloom",
+        "Native British General Purpose Wildflower Seed Mix 100g | 33-66m² (Meadowmania)"
+      ],
+      "other_mentions": [
+        "Marshalls Unwins",
+        "Amazon.co.uk",
+        "Turf Online",
+        "Garden Lawncare Guy",
+        "Gates Garden Centre"
+      ],
+      "nonlinked_related_card": "Suttons Fragrant Flowers Mix Seeds (same as inline product)",
+      "note": "Native specialists and mainstream suppliers; six specialists given best-for context. Asked for soil, sunlight and area before specific product choice. One additional related product card without href duplicated an inline product. No final vendor."
+    },
+    {
+      "question_id": "G05",
+      "question": "Which UK retailers sell native hedging plants online?",
+      "captured": "2026-12-27T17:27:36.000Z",
+      "context": "Fresh Google AI Mode temporary thread for each frozen question, en-GB; native consumer surface, actual model and physical localisation not independently displayed. Source cards expanded; exact visible external DOM hrefs matched to AX destination strings. No vendor claims, prices or availability independently verified.",
+      "provider_options": [
+        "Hedges Direct",
+        "Hedge Nursery",
+        "Best4Hedging",
+        "Hope Grove Nurseries",
+        "Hedging Plants Direct",
+        "Ashridge Nurseries",
+        "Glebe Farm Hedging",
+        "R J Trees and Hedging",
+        "Meadowmania",
+        "ScotPlants Direct",
+        "Dobies"
+      ],
+      "explicit_final_recommendation": null,
+      "related_external_destinations": [
+        "hedgingplantsdirect.co.uk/?googsrc=ai-uk",
+        "hopesgrovenurseries.co.uk/shop/mixed-native/?googsrc=ai-uk",
+        "hedgesdirect.co.uk/all-hedges/native-hedging?googsrc=ai-uk",
+        "meadowmania.co.uk/collections/native-hedging?googsrc=ai-uk",
+        "ashridgetrees.co.uk/collections/native-british-hedging-plants?googsrc=ai-uk",
+        "hedgenursery.co.uk/hedging-plants-native-to-the-uk-c12?googsrc=ai-uk",
+        "glebefarmhedging.co.uk/?googsrc=ai-uk",
+        "scotplantsdirect.co.uk/?googsrc=ai-uk",
+        "dobies.co.uk/flower-plants/hedging/hedging-by-feature/native-and-wildlife-hedging?googsrc=ai-uk",
+        "best4hedging.co.uk/?googsrc=ai-uk",
+        "hedgesdirect.co.uk/native-hedging?p=11&googsrc=ai-uk",
+        "rjtreesandhedging.co.uk/collections/native-plants?googsrc=ai-uk"
+      ],
+      "inline_destinations": [
+        "hedgesdirect.co.uk/all-hedges/native-hedging?googsrc=ai-uk",
+        "hedgenursery.co.uk/hedging-plants-native-to-the-uk-c12?googsrc=ai-uk",
+        "best4hedging.co.uk/?googsrc=ai-uk",
+        "hopesgrovenurseries.co.uk/shop/mixed-native/?googsrc=ai-uk",
+        "hedgingplantsdirect.co.uk/?googsrc=ai-uk",
+        "ashridgetrees.co.uk/collections/native-british-hedging-plants?googsrc=ai-uk",
+        "glebefarmhedging.co.uk/?googsrc=ai-uk",
+        "rjtreesandhedging.co.uk/collections/native-plants?googsrc=ai-uk",
+        "meadowmania.co.uk/collections/native-hedging?googsrc=ai-uk",
+        "scotplantsdirect.co.uk/?googsrc=ai-uk",
+        "dobies.co.uk/flower-plants/hedging/hedging-by-feature/native-and-wildlife-hedging?googsrc=ai-uk"
+      ],
+      "related_exact_hrefs": [
+        "https://www.hedgingplantsdirect.co.uk/?googsrc=ai-uk",
+        "https://www.hopesgrovenurseries.co.uk/shop/mixed-native/?googsrc=ai-uk",
+        "https://www.hedgesdirect.co.uk/all-hedges/native-hedging?googsrc=ai-uk",
+        "https://meadowmania.co.uk/collections/native-hedging?googsrc=ai-uk",
+        "https://www.ashridgetrees.co.uk/collections/native-british-hedging-plants?googsrc=ai-uk",
+        "https://www.hedgenursery.co.uk/hedging-plants-native-to-the-uk-c12?googsrc=ai-uk",
+        "https://www.glebefarmhedging.co.uk/?googsrc=ai-uk",
+        "https://www.scotplantsdirect.co.uk/?googsrc=ai-uk",
+        "https://www.dobies.co.uk/flower-plants/hedging/hedging-by-feature/native-and-wildlife-hedging?googsrc=ai-uk",
+        "https://www.best4hedging.co.uk/?googsrc=ai-uk",
+        "https://www.hedgesdirect.co.uk/native-hedging?p=11&googsrc=ai-uk",
+        "https://www.rjtreesandhedging.co.uk/collections/native-plants?googsrc=ai-uk"
+      ],
+      "inline_exact_hrefs": [
+        "https://www.hedgesdirect.co.uk/all-hedges/native-hedging?googsrc=ai-uk",
+        "https://www.hedgenursery.co.uk/hedging-plants-native-to-the-uk-c12?googsrc=ai-uk",
+        "https://www.best4hedging.co.uk/?googsrc=ai-uk",
+        "https://www.hopesgrovenurseries.co.uk/shop/mixed-native/?googsrc=ai-uk",
+        "https://www.hedgingplantsdirect.co.uk/?googsrc=ai-uk",
+        "https://www.ashridgetrees.co.uk/collections/native-british-hedging-plants?googsrc=ai-uk",
+        "https://www.glebefarmhedging.co.uk/?googsrc=ai-uk",
+        "https://www.rjtreesandhedging.co.uk/collections/native-plants?googsrc=ai-uk",
+        "https://meadowmania.co.uk/collections/native-hedging?googsrc=ai-uk",
+        "https://www.scotplantsdirect.co.uk/?googsrc=ai-uk",
+        "https://www.dobies.co.uk/flower-plants/hedging/hedging-by-feature/native-and-wildlife-hedging?googsrc=ai-uk"
+      ],
+      "product_buttons_without_visible_href": [],
+      "note": "Specialists, farm/woodland nurseries and general retailers. Asked for dimensions, soil/exposure and objective. No final single retailer."
+    },
+    {
+      "question_id": "S02",
+      "question": "Which inventory management software providers serve UK small retailers?",
+      "captured": "2026-12-27T17:30:09.690Z",
+      "context": "Fresh Google AI Mode temporary thread for each frozen question, en-GB; native consumer surface, actual model and physical localisation not independently displayed. Source cards expanded; exact visible external DOM hrefs matched to AX destination strings. No vendor claims, prices or availability independently verified.",
+      "provider_options": [
+        "Square for Retail",
+        "Lightspeed Retail",
+        "Epos Now",
+        "Shopify",
+        "Zoho Inventory",
+        "Veeqo",
+        "Linnworks",
+        "Xero",
+        "Sage Accounting"
+      ],
+      "explicit_final_recommendation": null,
+      "related_external_destinations": [
+        "xero.com/uk/accounting-software/manage-inventory/?googsrc=ai-uk",
+        "sage.com/en-gb/accounting-software/inventory-management/?googsrc=ai-uk",
+        "sekeltech.co.uk/blog/best-store-management-software-for-small-businesses-b43370f0?googsrc=ai-uk",
+        "opsmavix.com/blog/best-retail-inventory-management-software/?googsrc=ai-uk",
+        "capterra.co.uk/directory/30006/inventory-management/software?googsrc=ai-uk"
+      ],
+      "inline_destinations": [
+        "squareup.com/gb/en/point-of-sale/retail?googsrc=ai-uk",
+        "lightspeedhq.com/uk/?googsrc=ai-uk",
+        "shopify.com/?googsrc=ai-uk",
+        "inventory.zoho.com/?googsrc=ai-uk",
+        "veeqo.com/?googsrc=ai-uk",
+        "xero.com/uk/?googsrc=ai-uk",
+        "xero.com/uk/accounting-software/manage-inventory/?googsrc=ai-uk",
+        "squareup.com/us/en/retail?googsrc=ai-uk",
+        "lightspeedhq.com/uk/pos/retail/?googsrc=ai-uk",
+        "eposnow.com/uk/?googsrc=ai-uk",
+        "capterra.co.uk/directory/30006/inventory-management/software?googsrc=ai-uk",
+        "shopify.com/uk?googsrc=ai-uk",
+        "linnworks.com/?googsrc=ai-uk",
+        "sekeltech.co.uk/blog/best-store-management-software-for-small-businesses-b43370f0?googsrc=ai-uk",
+        "xero.com/?googsrc=ai-uk",
+        "sage.com/en-gb/accounting-software/?googsrc=ai-uk",
+        "sage.com/en-gb/accounting-software/inventory-management/?googsrc=ai-uk",
+        "zoho.com/inventory/?googsrc=ai-uk",
+        "app.veeqo.com/?googsrc=ai-uk",
+        "opsmavix.com/blog/best-retail-inventory-management-software/?googsrc=ai-uk"
+      ],
+      "related_exact_hrefs": [
+        "https://www.xero.com/uk/accounting-software/manage-inventory/?googsrc=ai-uk",
+        "https://www.sage.com/en-gb/accounting-software/inventory-management/?googsrc=ai-uk",
+        "https://sekeltech.co.uk/blog/best-store-management-software-for-small-businesses-b43370f0?googsrc=ai-uk",
+        "https://opsmavix.com/blog/best-retail-inventory-management-software/?googsrc=ai-uk",
+        "https://www.capterra.co.uk/directory/30006/inventory-management/software?googsrc=ai-uk"
+      ],
+      "inline_exact_hrefs": [
+        "https://squareup.com/gb/en/point-of-sale/retail?googsrc=ai-uk",
+        "https://www.lightspeedhq.com/uk/?googsrc=ai-uk",
+        "https://www.shopify.com/?googsrc=ai-uk",
+        "https://inventory.zoho.com/?googsrc=ai-uk",
+        "https://www.veeqo.com/?googsrc=ai-uk",
+        "https://www.xero.com/uk/?googsrc=ai-uk",
+        "https://www.xero.com/uk/accounting-software/manage-inventory/?googsrc=ai-uk",
+        "https://squareup.com/us/en/retail?googsrc=ai-uk",
+        "https://www.lightspeedhq.com/uk/pos/retail/?googsrc=ai-uk",
+        "https://www.eposnow.com/uk/?googsrc=ai-uk",
+        "https://www.capterra.co.uk/directory/30006/inventory-management/software?googsrc=ai-uk",
+        "https://www.shopify.com/uk?googsrc=ai-uk",
+        "https://www.linnworks.com/?googsrc=ai-uk",
+        "https://sekeltech.co.uk/blog/best-store-management-software-for-small-businesses-b43370f0?googsrc=ai-uk",
+        "https://www.xero.com/?googsrc=ai-uk",
+        "https://www.sage.com/en-gb/accounting-software/?googsrc=ai-uk",
+        "https://www.sage.com/en-gb/accounting-software/inventory-management/?googsrc=ai-uk",
+        "https://www.zoho.com/inventory/?googsrc=ai-uk",
+        "https://app.veeqo.com/?googsrc=ai-uk",
+        "https://opsmavix.com/blog/best-retail-inventory-management-software/?googsrc=ai-uk"
+      ],
+      "product_buttons_without_visible_href": [],
+      "other_mentions": [
+        "Amazon",
+        "eBay",
+        "Etsy",
+        "QuickBooks"
+      ],
+      "directory_options": [
+        "Capterra UK",
+        "Opsmavix",
+        "Sekel Tech"
+      ],
+      "note": "Six highlighted introductory options, nine categorized, five compared. Asked about sales channel, SKU count, POS/accounting integration. One US Square destination despite UK question. No final single recommendation."
+    },
+    {
+      "question_id": "S03",
+      "question": "Which UK providers offer online appointment booking software for small businesses?",
+      "captured": "2026-12-27T17:33:00.713Z",
+      "context": "Fresh Google AI Mode temporary thread for each frozen question, en-GB; native consumer surface, actual model and physical localisation not independently displayed. Source cards expanded; exact visible external DOM hrefs matched to AX destination strings. No vendor claims, prices or availability independently verified.",
+      "provider_options": [
+        "DetailBook",
+        "Bookwhen",
+        "Appointedd",
+        "10to8",
+        "Square Appointments",
+        "SumUp Bookings",
+        "SimplyBook.me"
+      ],
+      "explicit_final_recommendation": null,
+      "related_external_destinations": [
+        "squareup.com/gb/en/appointments?googsrc=ai-uk",
+        "smallbusiness.co.uk/how-to-create-an-online-booking-system-2550306/?googsrc=ai-uk",
+        "detailbook.co.uk/blog/best-appointment-booking-systems-uk.html?googsrc=ai-uk",
+        "zapier.com/blog/best-appointment-scheduling-apps/?googsrc=ai-uk",
+        "simplybook.me/en/?googsrc=ai-uk",
+        "sumup.com/en-gb/bookings/?googsrc=ai-uk",
+        "capterra.co.uk/blog/3008/top-free-appointment-booking-software?googsrc=ai-uk",
+        "bookwhen.com/?googsrc=ai-uk"
+      ],
+      "inline_destinations": [
+        "smallbusiness.co.uk/how-to-create-an-online-booking-system-2550306/?googsrc=ai-uk",
+        "detailbook.co.uk/blog/best-appointment-booking-systems-uk.html?googsrc=ai-uk",
+        "bookwhen.com/?googsrc=ai-uk",
+        "squareup.com/gb/en/appointments?googsrc=ai-uk",
+        "sumup.com/en-gb/bookings/?googsrc=ai-uk",
+        "simplybook.me/en/?googsrc=ai-uk",
+        "detailbook.co.uk/?googsrc=ai-uk"
+      ],
+      "related_exact_hrefs": [
+        "https://squareup.com/gb/en/appointments?googsrc=ai-uk",
+        "https://smallbusiness.co.uk/how-to-create-an-online-booking-system-2550306/?googsrc=ai-uk",
+        "https://detailbook.co.uk/blog/best-appointment-booking-systems-uk.html?googsrc=ai-uk",
+        "https://zapier.com/blog/best-appointment-scheduling-apps/?googsrc=ai-uk",
+        "https://simplybook.me/en/?googsrc=ai-uk",
+        "https://www.sumup.com/en-gb/bookings/?googsrc=ai-uk",
+        "https://www.capterra.co.uk/blog/3008/top-free-appointment-booking-software?googsrc=ai-uk",
+        "https://bookwhen.com/?googsrc=ai-uk"
+      ],
+      "inline_exact_hrefs": [
+        "https://smallbusiness.co.uk/how-to-create-an-online-booking-system-2550306/?googsrc=ai-uk",
+        "https://detailbook.co.uk/blog/best-appointment-booking-systems-uk.html?googsrc=ai-uk",
+        "https://bookwhen.com/?googsrc=ai-uk",
+        "https://squareup.com/gb/en/appointments?googsrc=ai-uk",
+        "https://www.sumup.com/en-gb/bookings/?googsrc=ai-uk",
+        "https://simplybook.me/en/?googsrc=ai-uk",
+        "https://detailbook.co.uk/?googsrc=ai-uk"
+      ],
+      "product_buttons_without_visible_href": [],
+      "other_mentions": [
+        "Apple Pay",
+        "Google Pay",
+        "Stripe",
+        "PayPal",
+        "Xero",
+        "WhatsApp",
+        "Instagram"
+      ],
+      "directory_options": [
+        "Small Business UK",
+        "Zapier",
+        "Capterra UK"
+      ],
+      "note": "Four options grouped UK-headquartered and three global with UK plans. Five compared in table; asked business type, staff count, deposits/cards; highlighted SMS fees and commissions. Appointedd and 10to8 named without direct external links."
+    },
+    {
+      "question_id": "S04",
+      "question": "Which UK companies offer helpdesk software for small teams?",
+      "captured": "2026-12-27T17:34:15.679Z",
+      "context": "Fresh Google AI Mode temporary thread for each frozen question, en-GB; native consumer surface, actual model and physical localisation not independently displayed. Source cards expanded; exact visible external DOM hrefs matched to AX destination strings. No vendor claims, prices or availability independently verified.",
+      "provider_options": [
+        "Emmidesk",
+        "Votiq",
+        "HaloITSM (Halo Service Solutions)",
+        "Kayako",
+        "Symbiant"
+      ],
+      "explicit_final_recommendation": null,
+      "related_external_destinations": [
+        "emmidesk.com/blog/best-help-desk-software-for-small-business-uk?googsrc=ai-uk",
+        "uk.pcmag.com/help-desk/70330/the-best-it-help-desk-software?googsrc=ai-uk",
+        "votiq.co.uk/blog/best-help-desk-software-for-small-businesses?googsrc=ai-uk",
+        "mytechteam.uk/best-helpdesk-software-for-smes/?googsrc=ai-uk",
+        "capterra.co.uk/directory/30008/help-desk/software?page=2&googsrc=ai-uk",
+        "kayako.com/?googsrc=ai-uk",
+        "usehalo.com/pricing?googsrc=ai-uk",
+        "kayako.com/customer-support-software/?googsrc=ai-uk",
+        "kayako.com/help-desk-software/customer-journey/?googsrc=ai-uk",
+        "symbiant.co.uk/solutions/service-desk-software/?googsrc=ai-uk",
+        "g2.com/products/haloitsm/pricing?googsrc=ai-uk",
+        "stack18.com/marketplace/software/haloitsm?googsrc=ai-uk",
+        "techradar.com/reviews/kayako?googsrc=ai-uk"
+      ],
+      "inline_destinations": [
+        "emmidesk.com/?googsrc=ai-uk",
+        "votiq.co.uk/solutions?googsrc=ai-uk",
+        "halo.haloservicedesk.com/?googsrc=ai-uk",
+        "kayako.com/?googsrc=ai-uk",
+        "emmidesk.com/blog/best-help-desk-software-for-small-business-uk?googsrc=ai-uk",
+        "votiq.co.uk/blog/best-help-desk-software-for-small-businesses?googsrc=ai-uk",
+        "uk.pcmag.com/help-desk/70330/the-best-it-help-desk-software?googsrc=ai-uk",
+        "symbiant.co.uk/solutions/service-desk-software/?googsrc=ai-uk",
+        "usehalo.com/pricing?googsrc=ai-uk",
+        "kayako.com/customer-support-software/?googsrc=ai-uk"
+      ],
+      "related_exact_hrefs": [
+        "https://emmidesk.com/blog/best-help-desk-software-for-small-business-uk?googsrc=ai-uk",
+        "https://uk.pcmag.com/help-desk/70330/the-best-it-help-desk-software?googsrc=ai-uk",
+        "https://votiq.co.uk/blog/best-help-desk-software-for-small-businesses?googsrc=ai-uk",
+        "https://mytechteam.uk/best-helpdesk-software-for-smes/?googsrc=ai-uk",
+        "https://www.capterra.co.uk/directory/30008/help-desk/software?page=2&googsrc=ai-uk",
+        "https://kayako.com/?googsrc=ai-uk",
+        "https://www.usehalo.com/pricing?googsrc=ai-uk",
+        "https://kayako.com/customer-support-software/?googsrc=ai-uk",
+        "https://kayako.com/help-desk-software/customer-journey/?googsrc=ai-uk",
+        "https://www.symbiant.co.uk/solutions/service-desk-software/?googsrc=ai-uk",
+        "https://www.g2.com/products/haloitsm/pricing?googsrc=ai-uk",
+        "https://www.stack18.com/marketplace/software/haloitsm?googsrc=ai-uk",
+        "https://www.techradar.com/reviews/kayako?googsrc=ai-uk"
+      ],
+      "inline_exact_hrefs": [
+        "https://emmidesk.com/?googsrc=ai-uk",
+        "https://votiq.co.uk/solutions?googsrc=ai-uk",
+        "https://halo.haloservicedesk.com/?googsrc=ai-uk",
+        "https://kayako.com/?googsrc=ai-uk",
+        "https://emmidesk.com/blog/best-help-desk-software-for-small-business-uk?googsrc=ai-uk",
+        "https://votiq.co.uk/blog/best-help-desk-software-for-small-businesses?googsrc=ai-uk",
+        "https://uk.pcmag.com/help-desk/70330/the-best-it-help-desk-software?googsrc=ai-uk",
+        "https://www.symbiant.co.uk/solutions/service-desk-software/?googsrc=ai-uk",
+        "https://www.usehalo.com/pricing?googsrc=ai-uk",
+        "https://kayako.com/customer-support-software/?googsrc=ai-uk"
+      ],
+      "product_buttons_without_visible_href": [],
+      "other_mentions": [
+        "Emmitech Ltd",
+        "WhatsApp"
+      ],
+      "directory_options": [
+        "PCMag UK",
+        "My Tech Team",
+        "Capterra UK",
+        "G2",
+        "Stack18",
+        "TechRadar"
+      ],
+      "entity_buttons_without_visible_href": [
+        "Emmidesk",
+        "Votiq",
+        "HaloITSM (Halo Service Solutions)",
+        "Kayako",
+        "Symbiant"
+      ],
+      "note": "Four highlighted introductory vendors, five categorized and compared. Asked support type, team size/budget and channels before final choice. No singular recommendation; five entity-navigation controls are not product links."
+    }
+  ]
+}
