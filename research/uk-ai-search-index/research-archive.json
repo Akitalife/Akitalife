@@ -1,7 +1,7 @@
 {
   "title": "Agent Brennan GEO Research Archive",
   "publisher": "LB Marketing",
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "public_archive": "https://agentbrennan.com/ai-search-research-lab/#research-archive",
   "policy": "Append dated evidence and immutable batches, preserve original editions and versioned protocols, retain missing observations without treating them as zeros. Distinguish ordinary retrieval, consumer generated answers, provider API samples and planned studies. No claim of training use or independent review.",
   "entries": [
@@ -64,6 +64,13 @@
       "type": "New consumer Claude answers, separate cohort",
       "summary": "3 additional native Claude answers; 4 total, 34 named supply/installation option annotations, 88 retrieved link slots, 18 inline destinations (within-answer deduplication)",
       "evidence_url": "https://github.com/Akitalife/Akitalife/tree/main/research/uk-ai-search-index/panel-v2/2026-12-26/claude-feasibility-1414"
+    },
+    {
+      "date": "2026-12-27",
+      "label": "Google AI Mode third supplement",
+      "type": "New exploratory consumer answers",
+      "summary": "6 additional Google answers (16/30 Google; 17/90 cumulative exploratory v2); 59 linked related cards, 67 within-answer distinct inline destinations, 51 direct option annotations, no singular final recommendation",
+      "evidence_url": "https://github.com/Akitalife/Akitalife/tree/main/research/uk-ai-search-index/panel-v2/2026-12-24/supplement-20261227-1734"
     }
   ]
 }
