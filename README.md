@@ -11,13 +11,13 @@
 
 <img src="agent-brennan-geo-icon.png" width="96" height="96" alt="Official Agent Brennan GEO app icon" />
 
-**Published by LB Marketing · current ChatGPT and MCP Registry release v3.0.1 (26 December 2026) · 12 focused read-only MCP tools.**
+**Published by LB Marketing · current ChatGPT release v3.0.2 (27 December 2026) · 12 focused read-only MCP tools.**
 
 [Free GEO Lab](https://geo.agentbrennan.com/platform) · [GEO Exchange](https://geo.agentbrennan.com/platform?view=exchange) · [MCP installation guide](https://agentbrennan.com/agent-brennan-geo-install/) · [Glama](https://glama.ai/mcp/connectors/io.github.Akitalife/agent-brennan-geo) · [Official MCP Registry](https://registry.modelcontextprotocol.io/?q=agent-brennan-geo)
 
 [**Install free in ChatGPT**](https://chatgpt.com/plugins/plugin_asdk_app_6afde13bc5288191a8bef249135f5909) · [Web evidence workspace](https://agentbrennan.com/geo-evidence-lab/) · [Product Hunt](https://www.producthunt.com/products/agent-brennan-geo)
 
-Use the [branded Streamable HTTP endpoint](https://geo.agentbrennan.com/mcp/v3) for new compatible MCP connections. The published ChatGPT v3.0.1 app currently uses the equivalent Render /mcp/v3 URL; the legacy 21-tool /mcp endpoint remains available for existing clients. The free ChatGPT app performs a URL-first audit, collecting available public web evidence and page checks, attempting one separately labelled source-backed direct AI sample where available, and prioritising page-specific fixes. Native AI answer observations, API samples and owner-authorised Google Search Console metrics are distinct. No website writes, guaranteed citations or ranking claims.
+Use the [branded Streamable HTTP endpoint](https://geo.agentbrennan.com/mcp/v3) for new compatible MCP connections. The published ChatGPT v3.0.2 app uses this same branded endpoint. The former Render /mcp/v3 URL and legacy 21-tool /mcp endpoint remain available for existing clients. The free ChatGPT app performs a URL-first audit, collecting available public web evidence and page checks, attempting one separately labelled source-backed direct AI sample where available, and prioritising page-specific fixes. Native AI answer observations, API samples and owner-authorised Google Search Console metrics are distinct. No website writes, guaranteed citations or ranking claims.
 
 ### See the workflow
 
@@ -50,11 +50,14 @@ Independent replication and corrections welcome. The pilot is exploratory resear
 
 ## Release history
 
-### 3.0.1 — 26 December 2026 (current published release)
+### 3.0.2 — 27 December 2026 (current published ChatGPT release)
+- Published ChatGPT connection now uses the branded Streamable HTTP endpoint `https://geo.agentbrennan.com/mcp/v3`, retaining 12 focused read-only tools and legacy compatibility.
+
+### 3.0.1 — 26 December 2026 (previous published release)
 - Consolidated the free read-only ChatGPT app into 12 focused MCP tools and a default URL-first website GEO audit.
 - Collects available public web sources and inspected page evidence, attempts a separately labelled direct AI citation sample, and turns observed strengths and gaps into prioritised fixes with verification instructions. Missing evidence is explicitly unmeasured.
 - Named evidence surfaces and exact-question matched comparisons remain separate. Research, source review, competitor comparison and factual draft assistance remain available.
-- Registry publishes the branded Streamable HTTP /mcp/v3 endpoint. ChatGPT's current published URL is the equivalent Render /mcp/v3. Legacy /mcp remains available for existing 21-tool integrations.
+- Registry publishes the branded Streamable HTTP /mcp/v3 endpoint. At that release, ChatGPT's published URL was the equivalent Render /mcp/v3. Legacy /mcp remains available for existing 21-tool integrations.
 - [Verified registry entry](https://registry.modelcontextprotocol.io/?q=agent-brennan-geo) · [Install](https://agentbrennan.com/agent-brennan-geo-install/) · [Published ChatGPT listing](https://chatgpt.com/plugins/plugin_asdk_app_6afde13bc5288191a8bef249135f5909).
 
 ### Earlier registry releases
