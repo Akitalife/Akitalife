@@ -11,15 +11,18 @@
 
 <img src="agent-brennan-geo-icon.png" width="96" height="96" alt="Official Agent Brennan GEO app icon" />
 
-**Published by LB Marketing · ChatGPT v2.4.15 · 21 read-only MCP tools.**
+**Published by LB Marketing · current ChatGPT and MCP Registry release v3.0.1 (26 December 2026) · 12 focused read-only MCP tools.**
 
 [Free GEO Lab](https://geo.agentbrennan.com/platform) · [GEO Exchange](https://geo.agentbrennan.com/platform?view=exchange) · [MCP installation guide](https://agentbrennan.com/agent-brennan-geo-install/) · [Glama](https://glama.ai/mcp/connectors/io.github.Akitalife/agent-brennan-geo) · [Official MCP Registry](https://registry.modelcontextprotocol.io/?q=agent-brennan-geo)
 
 [**Install free in ChatGPT**](https://chatgpt.com/plugins/plugin_asdk_app_6afde13bc5288191a8bef249135f5909) · [Web evidence workspace](https://agentbrennan.com/geo-evidence-lab/) · [Product Hunt](https://www.producthunt.com/products/agent-brennan-geo)
 
-Investigate public website visibility using query-attributed search sources, independently observed AI answer evidence where available, competitor comparisons and page-specific prioritised actions. The ChatGPT app can use its host’s web research; the separate GEO Lab also offers direct API samples and connected, read-only Google Search Console metrics for properties the user is authorised to access. Observed results, unmeasured checks and provider limits remain distinct. No universal AI ranking or guaranteed citation is claimed.
+Use the [branded Streamable HTTP endpoint](https://geo.agentbrennan.com/mcp/v3) for new compatible MCP connections. The published ChatGPT v3.0.1 app currently uses the equivalent Render /mcp/v3 URL; the legacy 21-tool /mcp endpoint remains available for existing clients. The free ChatGPT app performs a URL-first audit, collecting available public web evidence and page checks, attempting one separately labelled source-backed direct AI sample where available, and prioritising page-specific fixes. Native AI answer observations, API samples and owner-authorised Google Search Console metrics are distinct. No website writes, guaranteed citations or ranking claims.
 
 ### See the workflow
+
+[**Worked public example: GOV.UK passport renewal**](https://agentbrennan.com/geo-evidence-lab/#ab-real-showcase) — 25 December 2026, 16:00–16:01 UTC. Exact question `renew UK passport online`. Two web retrieval samples and a separately labelled direct API answer with one verified target citation. Not a native consumer answer, Google ranking, client testimonial or endorsement.
+
 
 The screenshots below show the separate web workspace using a genuine imported sample of ChatGPT web search links collected on 23 December 2026. The GOV.UK public-domain example is not a client or endorsement; generated AI answers and Google rankings were not measured.
 
@@ -32,15 +35,33 @@ The screenshots below show the separate web workspace using a genuine imported s
 
 ## Public GEO research & AI search intelligence
 
-- [UK AI Search Visibility Index — expanded December 2026 baseline](https://agentbrennan.com/ai-search-research-lab/#uk-ai-search-index): 30 fixed UK buyer questions across six industries, 150 observed web-discovery links from 121 distinct hostnames, and a separately labelled consumer answer panel: 3 baseline observations plus 3 additional observations in the evening supplement. Monthly comparison planned from January 2027.
-  - [Download the question panel, raw CSVs and reproducible Python analysis](research/uk-ai-search-index/panel-v2/2026-12-24/) · [Original December pilot archive](research/uk-ai-search-index/2026-12/).
-  - Web-discovery results are not Google rankings or generated-answer citations. 6 of 90 planned consumer answer observations completed across baseline and supplement; two attempted but unavailable and 82 unrun. [Evening supplement and reproducible counts](research/uk-ai-search-index/panel-v2/2026-12-24/supplement-2307/).
+- [UK AI Search Visibility Index — public research archive](https://agentbrennan.com/ai-search-research-lab/#research-archive), evidence through 26 December 2026. Separate cohorts, not rankings or a pooled engine comparison:
+  - Ordinary web retrieval (24 Dec): 30/30 exact buyer questions, 150 returned URL slots, 121 distinct hostnames. [Data and reproduction](research/uk-ai-search-index/panel-v2/2026-12-24/) (not AI answers).
+  - Exploratory consumer answer panel: 11 of 90 planned observations complete — 10 Google AI Mode (10/30 Google slots), one exploratory ChatGPT Search; two attempts unverified, 77 unrun. [26 Dec Google supplement](research/uk-ai-search-index/panel-v2/2026-12-24/supplement-20261226-1342/) · [24 Dec historical supplement (6/90 at that date)](research/uk-ai-search-index/panel-v2/2026-12-24/supplement-2307/).
+  - Separate named-model ChatGPT Search repeat study: 12/90 first-wave observations; no matched repeat pairs yet. [Protocol and evidence](research/uk-ai-search-index/panel-v2/chatgpt-repeat-study-20261224/). [Descriptive reanalysis](research/uk-ai-search-index/panel-v2/chatgpt-repeat-study-20261224/analysis-20261226/): 11/12 answers had recommendation annotations; 162 captured inline destinations, only one explicitly ordered buyer shortlist. Not new observations or endorsements.
+  - Separate Claude consumer-web feasibility cohort: four observed home-energy answers; 34 possible supply/installation option annotations, 88 displayed retrieval link slots and 18 unique within-answer inline destinations summed across questions. [Dated evidence](research/uk-ai-search-index/panel-v2/2026-12-26/claude-feasibility-1414/).
+  - Next panel: [v3 preregistered study](research/uk-ai-search-index/panel-v3-preregistered-20261226/), 240 frozen questions, 12 sectors, 2,160 planned observations, zero collected as of 26 Dec. Not a completed dataset.
 - [Research paper: Counting Sources, Not Rankings](https://agentbrennan.com/geo-source-diversity-measurement-pilot/): why the number of returned links is not necessarily the number of distinct sources.
 - [GEO Confidence Protocol](https://geo.agentbrennan.com/platform/research/geo-confidence-protocol): a transparent methodology for measuring recommendation and citation variability, with [blank worksheets and reproduction script](research/geo-confidence-protocol/2026-12-24/). The examples are illustrative, not measured performance.
 - [GEO platform comparison](https://geo.agentbrennan.com/platform/benchmark): evidence-linked capability and pricing research, not an independent performance ranking.
 - [GEO Exchange](https://geo.agentbrennan.com/platform?view=exchange): free source-linked AI search news and research discovery desk.
 
 Independent replication and corrections welcome. The pilot is exploratory research published by LB Marketing, not peer-reviewed evidence of market rankings.
+
+## Release history
+
+### 3.0.1 — 26 December 2026 (current published release)
+- Consolidated the free read-only ChatGPT app into 12 focused MCP tools and a default URL-first website GEO audit.
+- Collects available public web sources and inspected page evidence, attempts a separately labelled direct AI citation sample, and turns observed strengths and gaps into prioritised fixes with verification instructions. Missing evidence is explicitly unmeasured.
+- Named evidence surfaces and exact-question matched comparisons remain separate. Research, source review, competitor comparison and factual draft assistance remain available.
+- Registry publishes the branded Streamable HTTP /mcp/v3 endpoint. ChatGPT's current published URL is the equivalent Render /mcp/v3. Legacy /mcp remains available for existing 21-tool integrations.
+- [Verified registry entry](https://registry.modelcontextprotocol.io/?q=agent-brennan-geo) · [Install](https://agentbrennan.com/agent-brennan-geo-install/) · [Published ChatGPT listing](https://chatgpt.com/plugins/plugin_asdk_app_6afde13bc5288191a8bef249135f5909).
+
+### Earlier registry releases
+- 2.4.15 — 25 Dec 2026, prior published release; 21 read-only tools at that release.
+- 2.4.13 — 25 Dec 2026; historical registry release.
+- 2.4.6 — 22 Dec 2026; historical registry release.
+- Older registry entries reference the shared legacy compatibility endpoint, rather than separately frozen server versions.
 
 ## Independent testing & feedback
 
