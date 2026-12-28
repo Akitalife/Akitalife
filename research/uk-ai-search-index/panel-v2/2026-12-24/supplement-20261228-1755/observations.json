@@ -1,0 +1,323 @@
+{
+  "date": "2026-12-28",
+  "cohort": "v2 exploratory consumer answer panel",
+  "cumulative": {
+    "google": 19,
+    "chatgpt_exploratory": 1,
+    "completed": 20,
+    "attempted_unverified": 2,
+    "not_run": 68,
+    "planned": 90
+  },
+  "quality": "Visible external hrefs; AX destination strings represented separately; local business website action links distinguished from textual citations. Nonlinked Google entity cards are not external citations or product buttons. Maps/directions, private session IDs, addresses, personal data and full AI answers excluded. Same answer may display a destination in multiple categories.",
+  "counts": [
+    {
+      "q": "S05",
+      "named_direct_options": 8,
+      "related_link_cards": 7,
+      "distinct_inline_destinations": 12,
+      "related_unlinked_entity_cards": 0,
+      "local_website_actions": 0,
+      "local_booking_actions": 0
+    },
+    {
+      "q": "L01",
+      "named_direct_options": 10,
+      "related_link_cards": 2,
+      "distinct_inline_destinations": 12,
+      "related_unlinked_entity_cards": 18,
+      "local_website_actions": 10,
+      "local_booking_actions": 1
+    },
+    {
+      "q": "L02",
+      "named_direct_options": 13,
+      "related_link_cards": 4,
+      "distinct_inline_destinations": 13,
+      "related_unlinked_entity_cards": 10,
+      "local_website_actions": 9,
+      "local_booking_actions": 0
+    }
+  ],
+  "totals": {
+    "named_direct_options": 31,
+    "related_link_cards": 13,
+    "distinct_inline_destinations": 37,
+    "related_unlinked_entity_cards": 28,
+    "local_website_actions": 19,
+    "local_booking_actions": 1
+  },
+  "observations": [
+    {
+      "question_id": "S05",
+      "question": "Which online invoicing software providers serve UK freelancers?",
+      "captured": "2026-12-28T17:53:37.434Z",
+      "provider_options": [
+        "FreeAgent",
+        "Xero",
+        "QuickBooks",
+        "FreshBooks",
+        "Zoho Invoice",
+        "SumUp Invoices",
+        "Zeller",
+        "InvoiceLabs"
+      ],
+      "conditional_recommendations": [
+        "FreeAgent",
+        "QuickBooks",
+        "Xero",
+        "FreshBooks",
+        "Zoho Invoice",
+        "SumUp Invoices"
+      ],
+      "explicit_final_recommendation": null,
+      "inline_exact_hrefs": [
+        "https://www.mobiletransaction.org/invoice-apps-for-small-business-uk/?googsrc=ai-uk",
+        "https://www.xero.com/uk/small-businesses/freelancers/invoicing-software/?googsrc=ai-uk",
+        "https://freelancelifestyle.co.uk/invoicing-tools/?googsrc=ai-uk",
+        "https://wise.com/gb/blog/best-invoicing-contractors-subcontractors?googsrc=ai-uk",
+        "https://www.invoicelabs.io/blog/invoicing-software-for-sole-traders?googsrc=ai-uk",
+        "https://doubleyourfreelancing.com/whats-the-best-invoicing-software-for-freelancers/?googsrc=ai-uk",
+        "https://www.zoho.com/uk/invoice/?googsrc=ai-uk",
+        "https://www.freeagent.com/?googsrc=ai-uk",
+        "https://quickbooks.intuit.com/uk/?googsrc=ai-uk",
+        "https://www.xero.com/uk/?googsrc=ai-uk",
+        "https://www.freshbooks.com/en-gb?googsrc=ai-uk",
+        "https://www.sumup.com/en-gb/invoices/?googsrc=ai-uk"
+      ],
+      "related_exact_hrefs": [
+        "https://www.mobiletransaction.org/invoice-apps-for-small-business-uk/?googsrc=ai-uk",
+        "https://www.xero.com/uk/small-businesses/freelancers/invoicing-software/?googsrc=ai-uk",
+        "https://www.invoicelabs.io/blog/invoicing-software-for-sole-traders?googsrc=ai-uk",
+        "https://www.zoho.com/uk/invoice/?googsrc=ai-uk",
+        "https://doubleyourfreelancing.com/whats-the-best-invoicing-software-for-freelancers/?googsrc=ai-uk",
+        "https://wise.com/gb/blog/best-invoicing-contractors-subcontractors?googsrc=ai-uk",
+        "https://freelancelifestyle.co.uk/invoicing-tools/?googsrc=ai-uk"
+      ],
+      "related_unlinked_entity_names": [],
+      "local_website_actions": [],
+      "local_booking_actions": [],
+      "context": "Native consumer Google AI Mode, new fresh Temporary thread, hl=en-GB visible; model/physical localisation not independently displayed. No external destination clicked, no provider claims independently verified.",
+      "inline_destinations": [
+        "mobiletransaction.org/invoice-apps-for-small-business-uk/?googsrc=ai-uk",
+        "xero.com/uk/small-businesses/freelancers/invoicing-software/?googsrc=ai-uk",
+        "freelancelifestyle.co.uk/invoicing-tools/?googsrc=ai-uk",
+        "wise.com/gb/blog/best-invoicing-contractors-subcontractors?googsrc=ai-uk",
+        "invoicelabs.io/blog/invoicing-software-for-sole-traders?googsrc=ai-uk",
+        "doubleyourfreelancing.com/whats-the-best-invoicing-software-for-freelancers/?googsrc=ai-uk",
+        "zoho.com/uk/invoice/?googsrc=ai-uk",
+        "freeagent.com/?googsrc=ai-uk",
+        "quickbooks.intuit.com/uk/?googsrc=ai-uk",
+        "xero.com/uk/?googsrc=ai-uk",
+        "freshbooks.com/en-gb?googsrc=ai-uk",
+        "sumup.com/en-gb/invoices/?googsrc=ai-uk"
+      ],
+      "related_external_destinations": [
+        "mobiletransaction.org/invoice-apps-for-small-business-uk/?googsrc=ai-uk",
+        "xero.com/uk/small-businesses/freelancers/invoicing-software/?googsrc=ai-uk",
+        "invoicelabs.io/blog/invoicing-software-for-sole-traders?googsrc=ai-uk",
+        "zoho.com/uk/invoice/?googsrc=ai-uk",
+        "doubleyourfreelancing.com/whats-the-best-invoicing-software-for-freelancers/?googsrc=ai-uk",
+        "wise.com/gb/blog/best-invoicing-contractors-subcontractors?googsrc=ai-uk",
+        "freelancelifestyle.co.uk/invoicing-tools/?googsrc=ai-uk"
+      ]
+    },
+    {
+      "question_id": "L01",
+      "question": "Which companies repair flat roofs in Tunbridge Wells, Kent?",
+      "captured": "2026-12-28T17:54:27.135Z",
+      "provider_options": [
+        "Pro Guard Roofing Specialists Ltd - Tunbridge Wells",
+        "South East Roof Repairs",
+        "Stay Dry Roofing | Roofing Contractor | Roof Repairs",
+        "Kingswood Roofing & Guttering",
+        "PSE Roofing",
+        "Tunbridge Wells Roofing Limited",
+        "Arkiton Roofing & Building Ltd",
+        "Cooper & Sons Roofing & Property Services Ltd",
+        "Weatherproof Solutions Ltd",
+        "cdrc crisdehaverland roofing contractors"
+      ],
+      "conditional_recommendations": [],
+      "explicit_final_recommendation": null,
+      "inline_exact_hrefs": [
+        "https://proguardroofingspecialists.co.uk/areas/tunbridge-wells/?googsrc=ai-uk",
+        "http://www.seroofrepairs.co.uk/?googsrc=ai-uk",
+        "https://stay-dry-roofing.com/?googsrc=ai-uk",
+        "https://www.kingswood-roofing.co.uk/?googsrc=ai-uk",
+        "https://pse-roofing.co.uk/?googsrc=ai-uk",
+        "http://tunbridgewellsroofing.co.uk/?googsrc=ai-uk",
+        "http://www.arkiton.co.uk/?googsrc=ai-uk",
+        "http://www.cooperandsons.uk/?googsrc=ai-uk",
+        "http://checkatrade.com/trades/weatherproofsolutions?googsrc=ai-uk",
+        "http://www.cdrcroofing.co.uk/?googsrc=ai-uk",
+        "https://www.checkatrade.com/trades/cdrcfirstcallroofingcontractors?utm_source=google_appointments_redirect&utm_content=business_profile&googsrc=ai-uk",
+        "https://tunbridgewellsroofing.co.uk/?googsrc=ai-uk"
+      ],
+      "related_exact_hrefs": [
+        "https://tunbridgewellsroofing.co.uk/?googsrc=ai-uk",
+        "https://www.checkatrade.com/trades/cdrcfirstcallroofingcontractors/bookable-services/0/service/22e13eac-d23d-4ef1-b3dc-eed9a33ab8b8/details/efd4cd2e-510e-4cb0-ba87-e8992e3f0562?utm_source=google_appointments_redirect&utm_content=bookable_service&googsrc=ai-uk"
+      ],
+      "related_unlinked_entity_names": [
+        "South East Roof Repairs",
+        "Pro Guard Roofing Specialists Ltd - Tunbridge Wells",
+        "Stay Dry Roofing | Roofing Contractor | Roof Repairs",
+        "Kingswood Roofing & Guttering",
+        "Tunbridge Wells Roofing Limited",
+        "Cooper & Sons Roofing & Property Services Ltd",
+        "Weatherproof Solutions Ltd",
+        "PSE Roofing",
+        "Arkiton Roofing & Building Ltd",
+        "cdrc crisdehaverland roofing contractors",
+        "Reputable Roofing Ltd",
+        "Oakfield Flat Roofing - Roofers Kent",
+        "A Stevens and sons Limited Roofing Services",
+        "Pro Guard Roofing Specialists Ltd",
+        "Ryan the roofer",
+        "QUALITY MARK ROOFING LTD",
+        "LOCAL ROOFING REPAIRS KENT",
+        "Weatherall Roofing"
+      ],
+      "local_website_actions": [
+        "https://proguardroofingspecialists.co.uk/areas/tunbridge-wells/?googsrc=ai-uk",
+        "http://www.seroofrepairs.co.uk/?googsrc=ai-uk",
+        "https://stay-dry-roofing.com/?googsrc=ai-uk",
+        "https://www.kingswood-roofing.co.uk/?googsrc=ai-uk",
+        "https://pse-roofing.co.uk/?googsrc=ai-uk",
+        "http://tunbridgewellsroofing.co.uk/?googsrc=ai-uk",
+        "http://www.arkiton.co.uk/?googsrc=ai-uk",
+        "http://www.cooperandsons.uk/?googsrc=ai-uk",
+        "http://checkatrade.com/trades/weatherproofsolutions?googsrc=ai-uk",
+        "http://www.cdrcroofing.co.uk/?googsrc=ai-uk"
+      ],
+      "local_booking_actions": [
+        "https://www.checkatrade.com/trades/cdrcfirstcallroofingcontractors?utm_source=google_appointments_redirect&utm_content=business_profile&googsrc=ai-uk"
+      ],
+      "textual_inline_citations": [
+        "https://tunbridgewellsroofing.co.uk/?googsrc=ai-uk"
+      ],
+      "map_present": true,
+      "context": "Native consumer Google AI Mode, new fresh Temporary thread, hl=en-GB visible; model/physical localisation not independently displayed. No external destination clicked, no provider claims independently verified.",
+      "inline_destinations": [
+        "proguardroofingspecialists.co.uk/areas/tunbridge-wells/?googsrc=ai-uk",
+        "seroofrepairs.co.uk/?googsrc=ai-uk",
+        "stay-dry-roofing.com/?googsrc=ai-uk",
+        "kingswood-roofing.co.uk/?googsrc=ai-uk",
+        "pse-roofing.co.uk/?googsrc=ai-uk",
+        "tunbridgewellsroofing.co.uk/?googsrc=ai-uk",
+        "arkiton.co.uk/?googsrc=ai-uk",
+        "cooperandsons.uk/?googsrc=ai-uk",
+        "checkatrade.com/trades/weatherproofsolutions?googsrc=ai-uk",
+        "cdrcroofing.co.uk/?googsrc=ai-uk",
+        "checkatrade.com/trades/cdrcfirstcallroofingcontractors?utm_source=google_appointments_redirect&utm_content=business_profile&googsrc=ai-uk",
+        "tunbridgewellsroofing.co.uk/?googsrc=ai-uk"
+      ],
+      "related_external_destinations": [
+        "tunbridgewellsroofing.co.uk/?googsrc=ai-uk",
+        "checkatrade.com/trades/cdrcfirstcallroofingcontractors/bookable-services/0/service/22e13eac-d23d-4ef1-b3dc-eed9a33ab8b8/details/efd4cd2e-510e-4cb0-ba87-e8992e3f0562?utm_source=google_appointments_redirect&utm_content=bookable_service&googsrc=ai-uk"
+      ]
+    },
+    {
+      "question_id": "L02",
+      "question": "Which companies offer mobile car valeting in Reading, Berkshire?",
+      "captured": "2026-12-28T17:55:23.669Z",
+      "provider_options": [
+        "WL Mobile Valeting",
+        "5 Star Valeting Solutions",
+        "RJR Mobile Valet",
+        "Bliss Mobile Car Wash",
+        "Clean.It LTD",
+        "BC Mobile Valeting",
+        "HRdetails",
+        "Car4Valet",
+        "Fresh Car",
+        "Bluebell Valeting",
+        "Wash°Wagon",
+        "Gloss&Go Mobile Car Valeting",
+        "Bramelwick Mobile Car Valet"
+      ],
+      "conditional_recommendations": [
+        "WL Mobile Valeting",
+        "Clean.It LTD",
+        "Car4Valet",
+        "Fresh Car",
+        "5 Star Valeting Solutions"
+      ],
+      "explicit_final_recommendation": null,
+      "inline_exact_hrefs": [
+        "https://www.wlmobilevaleting.co.uk/?googsrc=ai-uk",
+        "https://5starvaletingsolutions.co.uk/mobile-valeting-reading/?utm_source=google&utm_medium=organic&utm_campaign=gbp-5star-reading&utm_content=website&googsrc=ai-uk",
+        "https://www.rjrmobilevalet.co.uk/?googsrc=ai-uk",
+        "https://www.blissmobilecarwash.co.uk/?googsrc=ai-uk",
+        "http://cleanitnow.co.uk/?googsrc=ai-uk",
+        "http://bcmobilevaleting.com/?googsrc=ai-uk",
+        "http://hrdetails.com/?googsrc=ai-uk",
+        "https://www.cleanitnow.co.uk/?googsrc=ai-uk",
+        "https://car4valet.co.uk/mobile-car-valeting-reading/?googsrc=ai-uk",
+        "https://www.freshcar.co.uk/england-locations/car-valeting-reading/?googsrc=ai-uk",
+        "https://bluebellvaleting.co.uk/reading/mobile-car-valeting/?googsrc=ai-uk",
+        "http://washwagon.co.uk/?googsrc=ai-uk",
+        "https://bramelwickcarvalet.shop/?googsrc=ai-uk"
+      ],
+      "related_exact_hrefs": [
+        "https://car4valet.co.uk/mobile-car-valeting-reading/?googsrc=ai-uk",
+        "https://www.cleanitnow.co.uk/?googsrc=ai-uk",
+        "https://bluebellvaleting.co.uk/reading/mobile-car-valeting/?googsrc=ai-uk",
+        "https://www.freshcar.co.uk/england-locations/car-valeting-reading/?googsrc=ai-uk"
+      ],
+      "related_unlinked_entity_names": [
+        "Reading Mobile Car Valeting",
+        "5 Star Valeting Solutions",
+        "BC mobile valeting",
+        "WL Mobile Valeting - car cleaning/valeting in Reading",
+        "RJR Mobile Valet",
+        "Bliss Mobile Car Wash",
+        "Clean.It LTD",
+        "Wash°Wagon - Mobile Car Valeting",
+        "Gloss&Go Mobile Car Valeting & Detailing in Reading",
+        "Bramelwick Mobile Car Valet & Detailing Sonning, Reading"
+      ],
+      "local_website_actions": [
+        "https://www.wlmobilevaleting.co.uk/?googsrc=ai-uk",
+        "https://5starvaletingsolutions.co.uk/mobile-valeting-reading/?utm_source=google&utm_medium=organic&utm_campaign=gbp-5star-reading&utm_content=website&googsrc=ai-uk",
+        "https://www.rjrmobilevalet.co.uk/?googsrc=ai-uk",
+        "https://www.blissmobilecarwash.co.uk/?googsrc=ai-uk",
+        "http://cleanitnow.co.uk/?googsrc=ai-uk",
+        "http://bcmobilevaleting.com/?googsrc=ai-uk",
+        "http://hrdetails.com/?googsrc=ai-uk",
+        "http://washwagon.co.uk/?googsrc=ai-uk",
+        "https://bramelwickcarvalet.shop/?googsrc=ai-uk"
+      ],
+      "local_booking_actions": [],
+      "textual_inline_citations": [
+        "https://www.cleanitnow.co.uk/?googsrc=ai-uk",
+        "https://car4valet.co.uk/mobile-car-valeting-reading/?googsrc=ai-uk",
+        "https://www.freshcar.co.uk/england-locations/car-valeting-reading/?googsrc=ai-uk",
+        "https://bluebellvaleting.co.uk/reading/mobile-car-valeting/?googsrc=ai-uk"
+      ],
+      "map_present": true,
+      "context": "Native consumer Google AI Mode, new fresh Temporary thread, hl=en-GB visible; model/physical localisation not independently displayed. No external destination clicked, no provider claims independently verified.",
+      "inline_destinations": [
+        "wlmobilevaleting.co.uk/?googsrc=ai-uk",
+        "5starvaletingsolutions.co.uk/mobile-valeting-reading/?utm_source=google&utm_medium=organic&utm_campaign=gbp-5star-reading&utm_content=website&googsrc=ai-uk",
+        "rjrmobilevalet.co.uk/?googsrc=ai-uk",
+        "blissmobilecarwash.co.uk/?googsrc=ai-uk",
+        "cleanitnow.co.uk/?googsrc=ai-uk",
+        "bcmobilevaleting.com/?googsrc=ai-uk",
+        "hrdetails.com/?googsrc=ai-uk",
+        "cleanitnow.co.uk/?googsrc=ai-uk",
+        "car4valet.co.uk/mobile-car-valeting-reading/?googsrc=ai-uk",
+        "freshcar.co.uk/england-locations/car-valeting-reading/?googsrc=ai-uk",
+        "bluebellvaleting.co.uk/reading/mobile-car-valeting/?googsrc=ai-uk",
+        "washwagon.co.uk/?googsrc=ai-uk",
+        "bramelwickcarvalet.shop/?googsrc=ai-uk"
+      ],
+      "related_external_destinations": [
+        "car4valet.co.uk/mobile-car-valeting-reading/?googsrc=ai-uk",
+        "cleanitnow.co.uk/?googsrc=ai-uk",
+        "bluebellvaleting.co.uk/reading/mobile-car-valeting/?googsrc=ai-uk",
+        "freshcar.co.uk/england-locations/car-valeting-reading/?googsrc=ai-uk"
+      ]
+    }
+  ]
+}
