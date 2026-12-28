@@ -1,11 +1,12 @@
-- 👋 Hi
-- 👀 I’m interested in - ai, content, websites, videos, graphics, models and tools.
-- 🌱 I’m currently learning how to train my own ai tools even better!
+# Lee Brennan · Founder of LB Marketing
 
-- 📫 How to reach me - here!
-- 😄 Pronouns: - come on, im just a guy and i dont do feelings so lets leave the "pronouns" there.
-- ⚡ Fun fact: - life is controlled by your mindset.
+I’ve spent **20 years working in SEO**. Today I build tools at [LB Marketing](https://agentbrennan.com/) to investigate how AI search engines find, describe and cite businesses.
 
+I created **Agent Brennan GEO** to answer a practical question. When a buyer asks for a recommendation without naming your business, does your website appear in the answer, and which page gets cited?
+
+My work covers generative engine optimisation (GEO), technical SEO, WordPress and Model Context Protocol (MCP) development. I test branded and unbranded questions separately and trace citations back to the pages behind them.
+
+[View my published GEO skill on Agensi](https://www.agensi.io/skills/agent-brennan-geo-evidence-audit) · [Contact LB Marketing](mailto:info@agentbrennan.com)
 
 ## Agent Brennan GEO — free AI search visibility audit
 
