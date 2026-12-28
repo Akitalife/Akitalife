@@ -6,7 +6,7 @@ I created **Agent Brennan GEO** to answer a practical question. When a buyer ask
 
 My work covers generative engine optimisation (GEO), technical SEO, WordPress and Model Context Protocol (MCP) development. I test branded and unbranded questions separately and trace citations back to the pages behind them.
 
-[View my published GEO skill on Agensi](https://www.agensi.io/skills/agent-brennan-geo-evidence-audit) · [Contact LB Marketing](mailto:info@agentbrennan.com)
+[View my published GEO skill on Agensi](https://www.agensi.io/skills/agent-brennan-geo-evidence-audit)
 
 ## Agent Brennan GEO — free AI search visibility audit
 
