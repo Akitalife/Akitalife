@@ -1,10 +1,18 @@
 {
   "title": "Agent Brennan GEO Research Archive",
   "publisher": "LB Marketing",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "public_archive": "https://agentbrennan.com/ai-search-research-lab/#research-archive",
   "policy": "Append dated evidence and immutable batches, preserve original editions and versioned protocols, retain missing observations without treating them as zeros. Distinguish ordinary retrieval, consumer generated answers, provider API samples and planned studies. No claim of training use or independent review.",
   "entries": [
+    {
+      "date": "2026-12-29",
+      "label": "Three-batch AI recommendation repeatability study",
+      "type": "Participant-reported exploratory batched ChatGPT Search; separate cohort",
+      "summary": "18 exact questions × 3 batches = 54 reported records; 52 with relevant or partial evidence, 314 candidate mentions, 141 recommendation mentions, 258 listed citation rows; 14 comparable three-way sets (66.5% mean recommendation overlap). Not 54 independent conversations; does not fill independent panel.",
+      "evidence_url": "https://github.com/Akitalife/agent-brennan-geo-lab/tree/main/research/three-batch-20261229",
+      "related_url": "https://agentbrennan.com/same-questions-different-ai-recommendations/"
+    },
     {
       "date": "2026-12-28",
       "label": "Google AI Mode fourth supplement",
