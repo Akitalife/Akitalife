@@ -16,6 +16,8 @@ TARGET = ("GPT-6.2 Sol", "Instant", "ChatGPT consumer Search",
           "UK intent; actual localisation not separately displayed")
 FIELDS = ("visible_model", "model_mode", "surface", "session", "search_mode", "region")
 METRICS = ("candidate_jaccard", "recommendation_jaccard", "hostname_jaccard", "first_listed_agreement")
+LINK_FIELDS = ("inline_href_capture_status", "raw_inline_href_entries", "distinct_exact_inline_urls", "distinct_inline_hostnames")
+DERIVATION_VERSION = "1.1.0"
 
 def read_json(path):
     return json.loads(Path(path).read_text(encoding="utf-8"))
@@ -41,6 +43,40 @@ def hostnames(value):
             raise ValueError("Non-public or malformed exact href")
         hosts.add(p.hostname.lower().rstrip("."))
     return hosts
+
+def inline_link_counts(value, slot_status="completed"):
+    """Count exact recorded hrefs, not citation accuracy or title-only source cards.
+    Null means unavailable. An explicit empty list is a recorded empty list, not
+    evidence that a consumer answer had no citations.
+    """
+    if slot_status != "completed" or value is None:
+        return dict(zip(LINK_FIELDS, (slot_status if slot_status != "completed" else "unavailable", None, None, None)))
+    hosts = hostnames(value)
+    return dict(zip(LINK_FIELDS, ("recorded_nonempty" if value else "recorded_empty",
+                                 len(value), len(set(value)), len(hosts))))
+
+def summarize_inline_links(selected):
+    lists = [row.get("inline_exact_hrefs") for row in selected.values()]
+    measured = [v for v in lists if v is not None]
+    counts = [inline_link_counts(v) for v in measured]
+    all_urls = {u for v in measured for u in v}
+    all_hosts = {h for v in measured for h in hostnames(v)}
+    raw = sum(c["raw_inline_href_entries"] for c in counts) if measured else None
+    within = sum(c["distinct_exact_inline_urls"] for c in counts) if measured else None
+    return {
+        "completed_matched_answers": len(lists),
+        "answers_with_recorded_inline_href_list": len(measured),
+        "answers_with_nonempty_inline_href_list": sum(bool(v) for v in measured),
+        "answers_with_recorded_empty_inline_href_list": sum(not v for v in measured),
+        "completed_answers_with_unavailable_inline_href_list": len(lists)-len(measured),
+        "raw_inline_href_entries": raw,
+        "sum_distinct_exact_inline_urls_within_answers": within,
+        "globally_distinct_exact_inline_urls": len(all_urls) if measured else None,
+        "globally_distinct_inline_hostnames": len(all_hosts) if measured else None,
+        "within_answer_duplicate_href_entries": raw-within if measured else None,
+        "across_answer_duplicate_exact_url_occurrences": within-len(all_urls) if measured else None,
+        "scope": "Only exact archived inline href strings from completed matched answers with recorded lists; title-only source cards excluded. Empty is recorded empty, not confirmed absence of all citations. Null means unavailable; unrun slots are not included.",
+    }
 
 def jaccard(a, b):
     """Only two nonempty, measured sets are eligible; empty and null are unassessed."""
@@ -110,7 +146,8 @@ def compute(root):
     for key, slot in planned.items():
         rows = attempts[key]
         status = "completed" if key in selected else ("unavailable/retryable" if rows else "not_run")
-        coverage.append({**slot, "status":status, "attempts":len(rows), "completed_observed_utc":selected.get(key,{}).get("completed_observed_utc","")})
+        coverage.append({**slot, "status":status, "attempts":len(rows), "completed_observed_utc":selected.get(key,{}).get("completed_observed_utc",""),
+                         **inline_link_counts(selected.get(key,{}).get("inline_exact_hrefs"), status)})
     pairs, questions = [], []
     for qid in sorted(ids, key=lambda q: list(planned).index((1,q))):
         rows = [(rep,selected[(rep,qid)]) for rep in (1,2,3) if (rep,qid) in selected]
@@ -139,6 +176,7 @@ def compute(root):
         "questions_with_at_least_two":sum(x["matched_completed"]>=2 for x in questions),
         "questions_with_three":sum(x["matched_completed"]==3 for x in questions),
         "minimum_design_met":minimum, "matched_pairs":len(pairs), "primary_two_repeat_summary":primary,
+        "derivation_version": DERIVATION_VERSION, "inline_link_counts": summarize_inline_links(selected),
         "target_settings":dict(zip(FIELDS,TARGET)), "batch_manifest":batches,
         "limitations":["Partial coverage is not a final result.", "Exact inline href hostnames only; source-card titles excluded.", "Names are case/whitespace-normalised without guessing aliases; candidates, recommendations and other mentions are distinct.", "Matched observational data, not population inference, claim verification, or causal effect."]
     }
@@ -154,6 +192,8 @@ def main():
     coverage, questions, pairs, summary = compute(args.root)
     args.out.mkdir(parents=True,exist_ok=True)
     write_csv(args.out/"coverage.csv",coverage,list(coverage[0]))
+    link_fields = ["repeat","question_id","status","completed_observed_utc",*LINK_FIELDS]
+    write_csv(args.out/"answer_link_counts.csv", [{k:r[k] for k in link_fields} for r in coverage], link_fields)
     write_csv(args.out/"question_summary.csv",questions,list(questions[0]))
     write_csv(args.out/"matched_pairs.csv",pairs,["question_id","repeat_a","repeat_b","date_a","date_b","minimum_two_pair",*METRICS])
     (args.out/"summary.json").write_text(json.dumps(summary,indent=2)+"\n",encoding="utf-8")
