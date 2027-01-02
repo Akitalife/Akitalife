@@ -13,12 +13,27 @@ From this directory, run:
 
 ```bash
 python -m unittest -v
-python reproduce.py --out reproduced-2026-12-25
+python reproduce.py --out reproduced-local-v1.1.0
 ```
 
-The script reads the frozen question panel and archived named-model observations, refuses duplicate completed slots or changed prompts, excludes mismatched settings, and writes an independently reproducible coverage ledger, question summary, matched pair table, and JSON summary including SHA-256 hashes of every batch file used. It never overwrites an existing non-empty result directory. Source card titles are excluded from exact hostname metrics; exact hostnames are kept distinct (including www), names are case/whitespace-normalised without inferred aliases, and missing/empty comparisons remain unassessed rather than zero.
+The script reads the frozen question panel and archived named-model observations, refuses duplicate completed slots or changed prompts, excludes mismatched settings, and writes an independently reproducible coverage ledger, question summary, matched pair table, per-slot inline-link count CSV, and JSON summary including SHA-256 hashes of every batch file used. It never overwrites an existing non-empty result directory. Source card titles are excluded from exact hostname metrics; exact hostnames are kept distinct (including www), names are case/whitespace-normalised without inferred aliases, and missing/empty comparisons remain unassessed rather than zero.
 
 **Primary result rule:** the first two completed matched observations for each question (60 answers at minimum across all 30 questions) must exist before reporting the pooled primary overlap summaries. Three repeats per question are planned. Any partial pair-level observations remain descriptive and should not be called final results. No comparisons of the same question exist yet in the first 12 answers.
+
+## Addendum — 2 January 2027: separate inline-link denominators
+
+Thank you to [manmohm’s independent review](https://github.com/Akitalife/Akitalife/issues/1#issuecomment-8308063714) for identifying the ambiguity in the archived link totals. We reproduced the counts from the original two matched batch JSON files and distinguish four different denominators below.
+
+| Measure | Archived count |
+|---|---:|
+| Raw recorded inline href entries, including duplicates | 163 |
+| Sum of distinct exact inline URLs within each answer | 162 |
+| Distinct exact inline URLs across all recorded answers | 161 |
+| Distinct inline hostnames across all recorded answers | 141 |
+
+The E02 answer contains 13 recorded href entries but 12 distinct URLs because the same Federation of Master Builders URL appears twice. The British Gas homepage exact href appears in E03 and E05; it is counted once globally but once in each answer's distinct count. We preserve exact URL strings (including query strings and trailing slashes); the existing hostname extraction lowercases names and strips a terminal dot while keeping www and non-www distinct. Title-only source-card observations are excluded. These are counts of archived inline links, not supported claims, complete citation panels, rankings, or unique organisations.
+
+The [v1.1.0 derived summary](derived-20270102-v1.1.0/summary.json) and [per-slot inline link counts](derived-20270102-v1.1.0/answer_link_counts.csv) were generated offline by the updated reproduction script. All 12 completed matched answers have recorded nonempty inline href lists. 78 of 90 planned slots are still not run, with no matched pairs; there is no pooled primary overlap estimate. In the CSV, blank numeric cells mean not available or not collected, explained by the capture status. Zero is reserved for an explicitly recorded empty href list, not inferred citation absence. In the JSON, unavailable numeric totals are null. Original archived batches, earlier reproduced exports, the frozen protocol and the later separate January 1 90-answer study have not been altered.
 
 ## How to review this research
 
