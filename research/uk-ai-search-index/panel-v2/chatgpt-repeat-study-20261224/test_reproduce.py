@@ -4,7 +4,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from copy import deepcopy
-from reproduce import TARGET, FIELDS, compute, overlap, jaccard, hostnames
+from reproduce import TARGET, FIELDS, compute, overlap, jaccard, hostnames, read_json, inline_link_counts
 
 PLAN=Path(__file__).parent/"planned-slots.csv"
 
@@ -60,6 +60,54 @@ class Tests(unittest.TestCase):
         self.batch([observation(self.slots[0],inline_exact_hrefs=None),observation(self.slots[30])])
         _,_,p,s=compute(self.root)
         self.assertIsNone(p[0]["hostname_jaccard"])
+    def test_inline_href_denominators(self):
+        A="https://www.example.org/a"; B="https://example.org/b"
+        self.batch([observation(self.slots[0],inline_exact_hrefs=[A,A,B]),
+                    observation(self.slots[1],inline_exact_hrefs=[A]),
+                    observation(self.slots[2],inline_exact_hrefs=None),
+                    observation(self.slots[3],inline_exact_hrefs=[]),
+                    observation(self.slots[4],status="unavailable",inline_exact_hrefs=[B])])
+        coverage,_,_,s=compute(self.root)
+        counts=s["inline_link_counts"]
+        self.assertEqual(counts["raw_inline_href_entries"],4)
+        self.assertEqual(counts["sum_distinct_exact_inline_urls_within_answers"],3)
+        self.assertEqual(counts["globally_distinct_exact_inline_urls"],2)
+        self.assertEqual(counts["globally_distinct_inline_hostnames"],2)
+        self.assertEqual(counts["within_answer_duplicate_href_entries"],1)
+        self.assertEqual(counts["across_answer_duplicate_exact_url_occurrences"],1)
+        self.assertEqual(counts["answers_with_recorded_inline_href_list"],3)
+        self.assertEqual(counts["completed_answers_with_unavailable_inline_href_list"],1)
+        self.assertEqual(counts["answers_with_recorded_empty_inline_href_list"],1)
+        self.assertEqual(coverage[0]["raw_inline_href_entries"],3)
+        self.assertIsNone(coverage[2]["raw_inline_href_entries"])
+        self.assertEqual(coverage[3]["raw_inline_href_entries"],0)
+        self.assertEqual(coverage[3]["inline_href_capture_status"],"recorded_empty")
+        self.assertIsNone(coverage[4]["raw_inline_href_entries"])
+        self.assertEqual(coverage[5]["inline_href_capture_status"],"not_run")
+    def test_all_inline_lists_unavailable(self):
+        self.batch([observation(self.slots[0],inline_exact_hrefs=None)])
+        _,_,_,s=compute(self.root)
+        self.assertIsNone(s["inline_link_counts"]["raw_inline_href_entries"])
+        self.assertIsNone(s["inline_link_counts"]["globally_distinct_exact_inline_urls"])
+    def test_archived_december_25_denominators(self):
+        archive=PLAN.parent
+        for name in ("batch-20261225-1022","batch-20261225-1200"):
+            target=self.root/name; target.mkdir()
+            (target/"observations.json").write_bytes((archive/name/"observations.json").read_bytes())
+        coverage,_,_,summary=compute(self.root)
+        counts=summary["inline_link_counts"]
+        self.assertEqual((summary["matched_completed"],summary["matched_not_run"],summary["matched_pairs"]),(12,78,0))
+        self.assertFalse(summary["minimum_design_met"])
+        self.assertEqual(tuple(counts[k] for k in ("raw_inline_href_entries","sum_distinct_exact_inline_urls_within_answers","globally_distinct_exact_inline_urls","globally_distinct_inline_hostnames")),(163,162,161,141))
+        e02=next(r for r in coverage if r["repeat"]=="1" and r["question_id"]=="E02")
+        self.assertEqual((e02["raw_inline_href_entries"],e02["distinct_exact_inline_urls"]),(13,12))
+        batch=read_json(archive/"batch-20261225-1022"/"observations.json")["observations"]
+        by_id={r["question_id"]:r["inline_exact_hrefs"] for r in batch}
+        fmb="https://www.fmb.org.uk/homepicks/solar-panels/solar-panel-installers/?utm_source=chatgpt.com"
+        gas="https://www.britishgas.co.uk/?utm_source=chatgpt.com"
+        self.assertEqual(by_id["E02"].count(fmb),2)
+        self.assertIn(gas,by_id["E03"])
+        self.assertIn(gas,by_id["E05"])
     def test_bad_href_rejected(self):
         with self.assertRaises(ValueError): hostnames(["https://someuser:secret@example.com"])
 
